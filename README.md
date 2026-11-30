@@ -63,6 +63,8 @@ netlify.toml             <- publish = "site"
 Never invent or round a deal, date or number: copy what Goodyear publishes.
 The store offers the Tyre Protection Plan and mileage warranties. Each Goodyear
 promotion needs Harshil's OK before it goes on the site (his instruction, 24 Nov 2026).
+Never put a "4th tyre free" / buy-3-get-1 tyre offer on the website, even if Goodyear or
+a competitor runs one (Harshil's instruction, 1 Dec 2026).
 
 ## Dates to remember
 
