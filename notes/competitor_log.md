@@ -2,6 +2,24 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-02
+
+### Workshop competitors: what changed
+- **Bridgestone Select** (Hobart, Moonah): end dates confirmed from Bridgestone's terms. Ecopia, Turanza Serenity Plus and Firestone run 1–31 Dec 2026. Supercat car runs 1 Nov – 31 Dec 2026. Dueler A/T002 and selected Potenza run **1 Dec 2026 – 31 Jan 2027**. Hobart store hours are Mon–Fri 7:45–5 and Sat 9–12. Still no published prices and no online booking.
+- **Bob Jane T-Marts**: its Pirelli set-of-4 prize draw (Australian Open hospitality) closed 30 Nov. No December deal found.
+- **Tyrepower**: Michelin buy 4 selected tyres for a gift card of $100 (17" and under), $150 (18–19") or $200 (20"+), confirmed 1 Nov – 31 Dec 2026 (claims by 14 Jan 2027). Toyo CR1 buy 3 get 1 is badged "Big December Deals"; the end date is still unconfirmed. Their specials page also shows Kumho and Pirelli banners that may be out of date.
+- **mycar**: Hobart battery page publishes **batteries from $129 fitted** (old battery disposed). No December service deal found.
+- **Goodyear Bellerive / Moonah and Goodyear national**: no current promotions listed.
+- Michelin is the only national brand promotion confirmed for December. None found for Pirelli, Continental or Dunlop.
+- Still no Hobart competitor publishes alignment or logbook service prices.
+
+### IT / web design: what changed
+- New to the list: **White Peak Digital** (Macquarie St, Hobart). No prices shown. Free quote and strategy call, 30 days of free bug fixes, paid audits. New projects closed for 2026.
+- **iDesign Websites** (Hobart, sole operator): websites from $1,400. This figure is from a June 2025 listing.
+- **WebCraft Studio** (Adelaide, runs Tasmanian suburb pages): 1 page $399, 3 pages $899, up to 8 pages $1,499. Hosting $30 a month. No deposit: pay after approving the draft. 5–10 days to go live.
+- **Sites n Stores** (national, Hobart page): free SEO audit, site in 28 days, no prices.
+- WP Creative is Sydney-based. Its care plans are sold in hours a month (from 20).
+
 ## 2026-12-01 (first run, baseline)
 
 ### Workshop competitors (Hobart area)
