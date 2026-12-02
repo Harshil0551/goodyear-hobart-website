@@ -2,6 +2,23 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-03
+
+### Workshop competitors: what changed
+- **Tyrepower**: Toyo Proxes CR1 / CR1 SUV buy 3 get 1 end date now confirmed: 1–31 Dec 2026. The specials page now shows only the Toyo and Michelin deals; the old Kumho and Pirelli banners are gone.
+- **Bob Jane T-Marts**: the December 2026 national promotions are now live. Store participation at Harrington St is not confirmed. Kumho 30% off a set of 4 (1–31 Dec, not with other offers). Buy 3 get 1 on Bridgestone, Hankook, Yokohama, RoadX and the Bob Jane All Rounder. Pirelli cashback $50/$100/$150, Michelin eGift card $100/$150/$200, Monster/PDW wheels 30–40% off. The site states fitting is about $25 per tyre.
+- **JAX** (Launceston only): buy 4 Goodyear Assurance MaxGuard or MaxGuard SUV and get $50 (17" and under) or $100 (18"+) off the invoice, to 31 Dec 2026. This isn't listed on goodyear.com.au/promotions.
+- **Bridgestone Select Hobart/Moonah**: no change. Zip, Afterpay and Latitude; still no prices and no online booking.
+- **mycar**: no December deal. It lists standing programs only: Brakes for Life, Tyrelife Saver, and 12 months' roadside assistance with some services.
+- **Unverified location**: workshops elsewhere are posting a free air-con refresh (valued at $99) for bookings in December, a "general service from $99", and free safety checks.
+- Still no Hobart competitor publishes an alignment or logbook service price.
+- Not re-checked today: Ultra Tune, Beaurepaires, the independents, and the Pirelli/Hankook/Dunlop/Continental national pages. Firecrawl ran out of credits.
+
+### IT / web design: what changed
+- No new Christmas specials or fixed-price repair offers found from Hobart web designers.
+- WPCreative (Sydney, has a Hobart page): Care and Scale plans from 20 dev hours a month, free WordPress audit, 30-day bug-fix warranty, no prices.
+- New names to check next time: Jezweb, Site Centre, Passionates, codingclave, and Redback's care plans page (rb.com.au/plans).
+
 ## 2026-12-02
 
 ### Workshop competitors: what changed
