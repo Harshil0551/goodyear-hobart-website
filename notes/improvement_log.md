@@ -3,6 +3,16 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-04
+- **Site 1 (Goodyear)**: added FAQ structured data (FAQPage) built word for word from the 12 questions already in the "Questions? Answered." section. Why: it helps Google and AI search tools pick up the answers on prices, the membership, roadworthies and pick-up.
+- **Site 1**: the footer logo now has its own image address and loads only when someone scrolls down (lazy loading). Its size settings were also corrected to the real 480×173. Before, it waited for a script to copy the header logo. Why: one less job when the page first opens, and the logo still shows if the script fails.
+  Deployed as 6b11d06e3a80877a3657e201. check_live printed RESULT: OK, and the booking and enquiry forms are still listed. Previous deploy: 6b107dfce830aeb61cdca37e.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show.
+- **Site 2 (Hobart IT Services)**: not deployed. It is still waiting on Harshil's OK to restore the quote form's Netlify attribute. The live site was checked:
+  - All 11 files downloaded.
+  - No console errors, and nothing spills off screen at 1366px or 390px.
+  - The quote form is still registered.
+
 ## 2026-12-03
 - **Site 1 (Goodyear)**: moved the 7 built-in fonts to `site/fonts/*.woff2` and the logo to `site/media/logo.webp`, resized from 882px to 480px wide, its display size. Preloaded the two main fonts. Fonts are cached for a year (`_headers`). The page dropped from 442 KB to 175 KB, with no visual change. Why: the page shows sooner on phones, and returning visitors re-use the cached fonts.
   Deployed as 6b107dfce830aeb61cdca37e (check_live RESULT: OK; booking and enquiry forms still listed). Previous deploy: 6b0f2db84552593d4d1d62ac.

@@ -2,6 +2,35 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-04
+
+### Workshop competitors: what changed
+- **No new December deals found** at mycar, Bridgestone Select Hobart or any Hobart independent. mycar's last dated offer was $150 off a logbook service, which ran 7–20 Sep 2026 and has ended. Bob Jane was only partly re-checked because its offers page returned a 404. Buy 3 get 1 and the $25 fitting fee still show.
+- **Brand promotions:**
+  - Continental: only the expired June 2026 cashback is listed.
+  - Hankook: nothing current. The last one was Dynapro buy 3 get 1, Feb 2026.
+  - Goodyear/Dunlop: the eGift promotion is closed, with no December offer.
+  - Pirelli: no dated promotion seen (not fully verified).
+  - Michelin (see 1–3 Dec) is still the only national December brand promotion.
+- **Independents, first proper look:**
+  - Tazzy Tyres, 8 Gordons Hill Rd, Rosny Park: rated 4.9. Takes Afterpay, humm and Zip. Online quote request only, and no website of its own.
+  - TJP Auto, Derwent Park: 4.8 from 362 reviews. No website.
+  - La Macchina, 152 Harrington St: 4.8 from 174 reviews. Online quotes and bookings through AutoGuru, with Afterpay, humm and Zip.
+  - Bullz Automotive, 302A Argyle St, North Hobart: 5.0 from 10 reviews.
+  - None of them publish prices or deals.
+- **Ultra Tune**: no Tasmanian store (confirmed again; the official locator wasn't opened). Directories still list "Beaurepaires" at 96 Brisbane St, which is now this workshop. AutoGuru also lists a "Goodyear Autocare Moonah"; not checked.
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- **Jezweb** (Newcastle, remote, has a Hobart page): websites from $990, managed hosting from $50 a month, prices published.
+- **Codingclave** (India, has a Hobart page): fixed quotes from A$900, 1–3 weeks to go live. The page also lists 18 Hobart competitors' prices (updated 6 Oct 2026).
+- **Site Centre** (Queensland, has a Hobart page): redesigns $7,500–$15,000+.
+- **Redback care plans**: $100, from $220, and $550 + GST a month (no change).
+- **The Affordable Websites** (Tasmania page, last updated 2024): from $399/$599.
+- **Sites n Stores**: typical builds $2k–$10k+.
+- **Passionates**: global agency, not local.
+- No Christmas specials found.
+
 ## 2026-12-03
 
 ### Workshop competitors: what changed
