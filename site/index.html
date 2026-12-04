@@ -658,6 +658,11 @@ footer li{padding:4px 0}
   footer .wrap{padding-top:36px}
   .fbottom{margin-top:20px}
 }
+/* Keyboard access: skip link and a clear focus ring on every background */
+.skip{position:absolute;left:12px;top:-60px;z-index:10000;background:var(--yellow);color:var(--navy);font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;transition:top .15s}
+.skip:focus{top:12px}
+main#top:focus,main#top:focus-visible{outline:none;box-shadow:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--yellow);outline-offset:2px;box-shadow:0 0 0 5px var(--navy)}
 </style>
 <link rel="canonical" href="https://goodyearautocarehobart.com/">
 <meta property="og:image" content="https://goodyearautocarehobart.com/media/og-image.jpg">
@@ -672,6 +677,7 @@ footer li{padding:4px 0}
 <meta property="og:url" content="https://goodyearautocarehobart.com/">
 </head>
 <body>
+<a class="skip" href="#top">Skip to main content</a>
 
 <!-- ================= OFFERS TICKER ================= -->
 <div class="ticker" aria-label="Current offers">
@@ -701,7 +707,7 @@ footer li{padding:4px 0}
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
 <!-- ================= HERO ================= -->
 <section class="hero" id="hero">
@@ -1817,6 +1823,10 @@ document.addEventListener("click",e=>{
   smoothTo(y);
   try{ history.replaceState(null,"",id); }catch(err){ /* not allowed in some previews — safe to skip */ }
 });
+
+/* skip link: move keyboard focus to the main content (past the header and menu) */
+const skipLink=document.querySelector(".skip");
+if(skipLink) skipLink.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const m=document.getElementById("top");if(m){m.focus({preventScroll:true});scrollTo(0,0);}});
 
 /* ---------- active menu item + sliding underline ---------- */
 const navLinks=$$('#nav a[href^="#"]:not(.btn)');
