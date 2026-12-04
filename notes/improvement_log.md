@@ -3,6 +3,12 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-05
+- **Site 1 (Goodyear)**: added a "Skip to main content" link (it only appears when someone presses Tab) and a clear yellow-and-navy focus ring on links and buttons. Why: people who use a keyboard or switch device can see where they are on the dark sections, and can jump past the menu. No visual change for mouse and touch users.
+  Deployed as 6b1320fde195ae8299f33b1a. check_live printed RESULT: OK, and the booking and enquiry forms are still listed. Previous deploy: 6b11d06e3a80877a3657e201.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show.
+- **Site 2 (Hobart IT Services)**: not deployed; still waiting on Harshil's OK to restore the quote form's Netlify attribute. Live site checked: all files came down (10 images, page, favicon), no console errors, no overflow at 1366/390px, quote form still registered. Two phone screenshots still have empty alt text.
+
 ## 2026-12-04
 - **Site 1 (Goodyear)**: added FAQ structured data (FAQPage) built word for word from the 12 questions already in the "Questions? Answered." section. Why: it helps Google and AI search tools pick up the answers on prices, the membership, roadworthies and pick-up.
 - **Site 1**: the footer logo now has its own image address and loads only when someone scrolls down (lazy loading). Its size settings were also corrected to the real 480×173. Before, it waited for a script to copy the header logo. Why: one less job when the page first opens, and the logo still shows if the script fails.

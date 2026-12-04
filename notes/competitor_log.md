@@ -2,6 +2,22 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-05
+
+### Workshop competitors: what changed
+- **No new Hobart deals found today.** Bob Jane's deals page still shows buy 3 get 1 with a $25 fitting fee and says prices include fitting, balancing, disposal and warranty. Its Kumho/Yokohama 35% off "Black Friday early bird" (1 Oct – 30 Nov 2026) has ended.
+- **mycar Hobart tyre page**: no dated deal. It mentions free extras with tyres (wheel balancing, pressure checks; conditions apply), mobile tyre fitting, a rego tyre finder and Zip.
+- **Tyrepower North Hobart**: its store page now returns "page not found" (404). Not re-checked any further.
+- No Hobart Christmas service specials found. The "free oil change" and "20% off labour" Christmas posts in search results are from US workshops.
+- Not re-checked today: Bridgestone Select, Ultra Tune, Beaurepaires, JAX, the independents (no change expected since 1–4 Dec).
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- New: **Web Alchemist** (Hobart, sole designer, WordPress): small business and tradie websites **from $650**. Offers refreshes of existing sites and ongoing support. Shows verified Google reviews (Trustindex). Page updated 28 Nov 2026.
+- New: **Webgrow** (Hobart website maintenance page): quote-based, promises replies under a service-level agreement, health checks and security. No prices.
+- **DIY Digital** (national): website repair report from AU$150.
+- No Christmas specials found.
+
 ## 2026-12-04
 
 ### Workshop competitors: what changed
