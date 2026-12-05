@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-06
+
+### Workshop competitors: what changed
+- **No change found today.** Tyrepower's national specials still show only Toyo Proxes CR1 buy 3 get 1 (to 31 Dec) and the Michelin gift card (to 31 Dec). Bridgestone's car offers page still shows 4th tyre free on selected lines (rego/size tyre search, Tyre Price Promise).
+- **Tyrepower North Hobart** store page still returns "page not found" (2nd day). Their Hobart customers can't see store details online.
+- **Bob Jane**: no new Christmas or Hobart-specific deal found.
+- Not re-checked today: mycar (store page only listed in search), Ultra Tune, Beaurepaires, JAX, independents.
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- No new Hobart web designers or specials found. Airtasker lists 20 Hobart web designers (free quotes, same-day options, no fixed prices).
+- No change to the price ladder: Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400.
+
 ## 2026-12-05
 
 ### Workshop competitors: what changed
