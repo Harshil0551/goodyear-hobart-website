@@ -229,6 +229,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue2);b
 .addon-p{display:flex;gap:22px}
 .addon-p span{font-family:"Barlow Condensed";font-weight:800;font-size:30px;color:var(--navy);line-height:1}
 .addon-p span.m{color:var(--green)}
+.combo{margin:0 0 26px;border:2px solid var(--yellow);background:#fffbea}
+.combo-fine{flex-basis:100%;margin:0;font-size:12.5px;color:var(--muted)}
 .addon-p small{display:block;font-family:"Barlow";font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
 
 .ppi-wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:stretch}
@@ -889,9 +891,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
   <div class="wrap">
     <div class="head rv">
       <span class="eyebrow">End-of-year deals</span>
-      <h2>Big savings until 31 December</h2>
-      <p>Get your car ready for summer road trips. These deals end at midnight on 31 December 2026.</p>
+      <h2>Get road-trip ready</h2>
+      <p>Big savings until 31 December. Get your car ready for summer road trips. These deals end at midnight on 31 December 2026.</p>
       <p style="margin-top:10px"><a href="#goodyear" style="color:var(--yellow);font-weight:700">Goodyear promotions &amp; tyre warranties →</a></p>
+      <p style="margin-top:6px"><a href="#combo" style="color:var(--yellow);font-weight:700">Service + Mini Detail combo $279 →</a> &nbsp; <a href="#tyre-cleaning" style="color:var(--yellow);font-weight:700">Tyre cleaning, all 4 for $120 →</a></p>
     </div>
     <div class="countdown rv" id="countdown"></div>
     <div class="deal-grid">
@@ -1140,9 +1143,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
       <h2>Showroom shine, Hobart prices</h2>
       <p>Choose your clean. Members save on every package — and 2 car washes come free with the Boost Membership.</p>
     </div>
+    <div class="addon combo rv" id="combo"><div><b>Combo deal: Service + Mini Detail</b><span>A general service and a Mini Detail in one visit. Runs right, looks new.</span></div>
+      <div class="addon-p"><span><small>Combo</small>$279</span><span class="m"><small>You save</small>$30</span></div>
+      <button class="btn btn-b btn-sm" data-book="general" data-note="Service + Mini Detail combo ($279)">Book the combo</button>
+      <p class="combo-fine">Normally $309 ($129 general service + $180 Mini Detail). General service covers oil up to 4.8 L and an oil filter; extra oil and parts are charged extra. Not with other offers.</p></div>
     <div class="det-grid" id="detGrid"></div>
-    <div class="addon rv"><div><b>Add-on: Tyre cleaning</b><span>Deep-clean and dress all your tyres</span></div>
-      <div class="addon-p"><span><small>Per tyre</small>$40</span><span class="m"><small>Members</small>$25</span></div>
+    <div class="addon rv" id="tyre-cleaning"><div><b>Make your wheels pop: tyre cleaning</b><span>Deep-clean and dress all 4 tyres. Add it to any service or tyre fitting.</span></div>
+      <div class="addon-p"><span><small>All 4 tyres</small>$120</span><span class="m"><small>Members</small>$25/tyre</span></div>
       <button class="btn btn-b btn-sm" data-book="tyreclean">Book tyre cleaning</button></div>
   </div>
 </section>
@@ -1373,7 +1380,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
           <div class="sub-box hidden" id="wMemNo" style="margin:-4px 0 10px"><label for="wMem">Member number or name on membership</label><input id="wMem"></div>
           <div class="tog" data-tog="pickup"><div><b>Pick-up &amp; drop-off</b><small id="pkNote">We collect and return your car, within 20 km</small></div><span class="tp" id="pickPrice">$20</span></div>
           <div class="sub-box hidden" id="wAddr" style="margin:-4px 0 10px"><label for="wAddress">Pick-up address</label><input id="wAddress" placeholder="Street, suburb"></div>
-          <div class="tog" data-tog="tclean"><div><b>Tyre cleaning (4 tyres)</b><small id="tcNote">$40 per tyre · members $25</small></div><span class="tp" id="tcPrice">$160</span></div>
+          <div class="tog" data-tog="tclean"><div><b>Tyre cleaning (4 tyres)</b><small id="tcNote">All 4 for $120 · members $25 a tyre</small></div><span class="tp" id="tcPrice">$120</span></div>
           <div class="tog" data-tog="wash"><div><b>Add a car wash</b><small>Exterior wash, body &amp; tyre clean</small></div><span class="tp">$100</span></div>
           <div class="tog" data-tog="pension"><div><b>Senior / pensioner card</b><small>Show your card when you drop off</small></div><span class="sw"></span></div>
           <div class="tog" data-tog="wait"><div><b>I'll wait while it's done</b><small>Where the job allows</small></div><span class="sw"></span></div>
@@ -1468,7 +1475,8 @@ const MEMBER_FREE_ALIGN_TYRES = 4;        // free wheel alignment when members b
 const ALIGN_PRICE = null;                 // ⚠ your wheel alignment price — shows as a $ saving in the calculator once set
 const ROTATION_PRICE = null;              // ⚠ your tyre rotation price — same
 const PICKUP_FEE = {member:10, standard:20};   // members get 2 included in the $850 pack
-const TYRE_CLEAN = {member:25, standard:40};   // per tyre
+const TYRE_CLEAN = {member:25, standard:40, set4:120};   // per tyre; set4 = all 4 tyres for non-members
+const tc4 = ()=> st.member ? 4*TYRE_CLEAN.member : TYRE_CLEAN.set4;
 // Boost Membership — used for the "What's the difference for you?" table and savings calculator
 const PACK = {price:850, services:6, servicePrice:129, washes:2, washPrice:100, pickups:2};
 const PPI = [
@@ -1511,7 +1519,7 @@ const SERVICES = [
   {id:"ppi", name:"Pre-purchase inspection", short:"Pre-purchase check", icon:"search", price:70, label:"From",
    desc:"Buying a used car? We check it over properly before you hand over your money.", member:"Japanese cars $70 · German cars $100"},
   {id:"tyreclean", name:"Tyre cleaning", short:"Tyre cleaning", icon:"tyre", price:40, unit:"/tyre", label:"Per tyre",
-   desc:"Deep-clean and dress your tyres so they look brand new. Great with a car wash.", member:"Members: $25 per tyre"},
+   desc:"Make your wheels pop. Deep-clean and dress your tyres so they look brand new: all 4 for $120, or $40 for a single tyre. Great with a car wash.", member:"Members: $25 per tyre"},
   {id:"aircon", name:"Air-con service", short:"Air-con", icon:"snow", price:null, soon:"Partner workshop",
    desc:"Air-con service and re-gas through our partner workshop for now — in-house soon.", member:"Book with us — we organise it"},
   {id:"labour", name:"Other labour", short:"Something else", icon:"wrench", price:LABOUR_RATE, unit:"/hr", label:"Labour rate",
@@ -1653,7 +1661,7 @@ document.querySelectorAll(".flogo").forEach(i=>{i.src=$("#logoImg").src;});
 })();
 
 /* ---------- ticker ---------- */
-const offers = ["<b>DEAL</b> 10% off tyres until 31 Dec","<b>DEAL</b> 20% off labour until 31 Dec","<b>DEAL</b> Up to 25% off detailing","<b>NEW</b> $850 Boost Membership from 1 Jan 2027 — 6th service FREE","<b>MEMBERS</b> 10% off parts &amp; labour","<b>MEMBERS</b> Free wheel alignment with 4 tyres","<b>MEMBERS</b> Free tyre rotation every service","Pick-up &amp; drop-off from $10","<b>SERVICE</b> General service from $129","<b>FREE</b> Tyre inspection — no inspection charge","<b>PRICE BEAT</b> Got a quote? We'll try to beat it — T&amp;Cs apply","<b>NEW</b> Pre-purchase inspections — Japanese $70 · German $100","<b>RWC</b> Roadworthy $145 — drop off, we do the rest","Tyre cleaning $40/tyre · members $25","Afterpay available","Senior &amp; pensioner discounts"].filter(o=>!(o.indexOf("<b>DEAL</b>")===0 && new Date()>DEALS_END));
+const offers = ["<b>DEAL</b> 10% off tyres until 31 Dec","<b>DEAL</b> 20% off labour until 31 Dec","<b>DEAL</b> Up to 25% off detailing","<b>NEW</b> $850 Boost Membership from 1 Jan 2027 — 6th service FREE","<b>MEMBERS</b> 10% off parts &amp; labour","<b>MEMBERS</b> Free wheel alignment with 4 tyres","<b>MEMBERS</b> Free tyre rotation every service","Pick-up &amp; drop-off from $10","<b>SERVICE</b> General service from $129","<b>FREE</b> Tyre inspection — no inspection charge","<b>PRICE BEAT</b> Got a quote? We'll try to beat it — T&amp;Cs apply","<b>NEW</b> Pre-purchase inspections — Japanese $70 · German $100","<b>RWC</b> Roadworthy $145 — drop off, we do the rest","<b>COMBO</b> Service + Mini Detail $279 — save $30","<b>NEW</b> Make your wheels pop — tyre cleaning, all 4 for $120","Afterpay available","Senior &amp; pensioner discounts"].filter(o=>!(o.indexOf("<b>DEAL</b>")===0 && new Date()>DEALS_END));
 $("#ticker").innerHTML = [...offers,...offers].map(o=>`<span>${o}</span><span>•</span>`).join("");
 
 /* ---------- services ---------- */
@@ -1910,7 +1918,7 @@ $("#wDetOpts").addEventListener("click",e=>{const o=e.target.closest("[data-pkg]
 
 document.addEventListener("click",e=>{
   const o=e.target.closest("[data-open-book]"); if(o){ openWiz(); return; }
-  const b=e.target.closest("[data-book]"); if(b && !b.closest("#wiz")){ openWiz(b.dataset.book,b.dataset.pkg); }
+  const b=e.target.closest("[data-book]"); if(b && !b.closest("#wiz")){ openWiz(b.dataset.book,b.dataset.pkg); if(b.dataset.note){ const n=$("#wNotes"); if(n && !n.value.includes(b.dataset.note)) n.value=(n.value?n.value+" · ":"")+b.dataset.note; summary(); } }
 });
 document.addEventListener("keydown",e=>{
   if(e.key==="Escape") closeWiz();
@@ -1949,7 +1957,7 @@ $$(".tog").forEach(t=>t.addEventListener("click",()=>{
   $("#wMemNo").classList.toggle("hidden",!st.member); $("#wAddr").classList.toggle("hidden",!st.pickup);
   $("#pickPrice").textContent=money(st.member?PICKUP_FEE.member:PICKUP_FEE.standard);
   $("#pkNote").textContent = st.member? "2 included in your membership, then $10 · within 20 km" : "We collect and return your car, within 20 km";
-  $("#tcPrice").textContent=money(4*(st.member?TYRE_CLEAN.member:TYRE_CLEAN.standard));
+  $("#tcPrice").textContent=money(tc4());
   summary();
 }));
 
@@ -1966,11 +1974,11 @@ function estimate(){
   else if(s.id==="inspect") total+=0;
   else if(s.id==="ppi"){ const x=PPI.find(x=>x.id===st.ppi); if(x.price!=null) total+=x.price; else known=false; }
   else if(s.id==="general"){ total+=s.price; known=false; }
-  else if(s.id==="tyreclean") total+=4*(st.member?TYRE_CLEAN.member:TYRE_CLEAN.standard);
+  else if(s.id==="tyreclean") total+=tc4();
   else known=false;
   if(st.pickup) total+=st.member?PICKUP_FEE.member:PICKUP_FEE.standard;
   if(st.wash) total+=100;
-  if(st.tclean && s.id!=="tyreclean") total+=4*(st.member?TYRE_CLEAN.member:TYRE_CLEAN.standard);
+  if(st.tclean && s.id!=="tyreclean") total+=tc4();
   return {total,known};
 }
 function summary(){
