@@ -2,6 +2,20 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-07
+
+### Workshop competitors: what changed
+- **No new Hobart deals found today.** No Christmas or December service specials from any Hobart workshop turned up in search.
+- **Tyrepower North Hobart**: store page still "page not found" (3rd day).
+- **Bob Jane**: the old deals page address now returns "page not found"; deals not re-read today (last seen 3 Dec: Kumho 30% off a set, buy 3 get 1 lines, $25 fitting fee, to 31 Dec).
+- **mycar Hobart tyres page**: no change. Free extras with tyres (wheel balancing, pressure checks; conditions apply), mobile tyre fitting, rego tyre finder, Zip. No dated deal.
+- Not re-checked today: Bridgestone Select (offers page moved), Ultra Tune, Beaurepaires, JAX, independents.
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- New name: **Chromatix** (has a Hobart page, office shown is Melbourne): agency, says 80+ awards since 2009, conversion-focused redesigns and maintenance. No prices.
+- No Christmas specials and no change to the price ladder (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-06
 
 ### Workshop competitors: what changed
