@@ -3,6 +3,12 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-08
+- **Site 1 (Goodyear)**: the three homepage photos are now served as WebP (`site/media/hero-*.webp`, same pictures and size), about 200 KB lighter in total (794 KB to 592 KB); the JPGs are kept in the folder. Sitemap date updated to 2026-12-08. Why: the top of the page shows sooner on phones.
+  Tested locally at 1366px and 390px: no console errors, no failed files, no overflow, both forms present. Committed bf05b58 (on top of yesterday's e0e723f). **NOT DEPLOYED**: the Netlify connector never connected again this run (2nd day). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so yesterday's robots.txt/sitemap and deal-heading changes are also not live. Next run: deploy main first.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute; Netlify also unavailable). Mirror checked: all 12 files came down, quote form still in the page, two phone screenshots still have empty alt text.
+
 ## 2026-12-07
 - **Site 1 (Goodyear)**: added `robots.txt` and `sitemap.xml` (both were missing; Google got a 404). Why: tells search engines the page exists and where the sitemap is.
 - **Site 1**: the three deal headings now read "10% Off tyres", "20% Off labour", "Up to 25% Off detailing" to screen readers and search engines (hidden text; the big number is hidden from screen readers so it isn't read twice). No visual change. Why: before, the headings said only "Off tyres" etc.

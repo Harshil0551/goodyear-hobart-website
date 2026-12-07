@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-08
+
+### Workshop competitors: what changed
+- **mycar** (New Town, Rosny): offers page now spells out its free "Tyre Care Plan": 30-day tyre satisfaction guarantee, 12-month road hazard replacement, free puncture repairs on eligible tyres, Tyrelife Saver (free balances, rotations, pressure checks), Brakes for Life, roadside assistance with some services. Still no dated December deal.
+- **Bob Jane**: deals still live (30% off a set of 4 on selected lines, buy 3 get 1 lines, $25 fitting fee, Afterpay); the old /promo address still 404s.
+- **Tyrepower North Hobart**: store page still "page not found" (4th day).
+- No Hobart Christmas service specials found in search.
+- Not re-checked today: Bridgestone Select, Ultra Tune, Beaurepaires, JAX, independents.
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- No new Hobart web designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-07
 
 ### Workshop competitors: what changed
