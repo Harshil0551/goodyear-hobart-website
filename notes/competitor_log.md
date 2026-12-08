@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-09
+
+### Workshop competitors: what changed
+- **Bridgestone Select Hobart** (91-93 Argyle St): no change. Six national "4th tyre free" lines still shown (Ecopia, Dueler A/T002, Turanza Serenity Plus, selected Potenza, Supercat, Firestone); no dates on the page. Store page: no prices, no online booking (enquiry link only), Zip/Afterpay/Latitude, Mon–Fri 7:45–5, Sat 9–12. An old "30% off Ecopia" page address now just shows the general offers page.
+- No Hobart Christmas service specials found in search (results were council Christmas events only).
+- Not re-checked today: Bob Jane, Tyrepower, mycar (all checked 8 Dec), Ultra Tune, Beaurepaires, JAX, independents.
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- No new Hobart web designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-08
 
 ### Workshop competitors: what changed

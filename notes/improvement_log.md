@@ -3,6 +3,13 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-09
+- **Site 1 (Goodyear)**: the green "member price" notes in the tyre/parts shop ("Free alignment with 4 tyres", "FREE — no charge", "10% off", 46 spots) are a shade darker (#0d7f45), so they now pass the readability contrast standard (was 4.1:1, now 4.7:1). The "Terms and conditions apply" links and the footer terms links are now underlined, so they don't rely on colour alone. Sitemap date 2026-12-09. Why: easier to read on phones in sunlight and for people with low vision; found by an automated accessibility check (axe).
+  Tested locally at 1366px and 390px: no console errors, no failed files, no overflow, both forms present. Committed a727542 (on top of bf05b58 and e0e723f). **NOT DEPLOYED**: the Netlify connector never connected this run (3rd day). Live site is still deploy 6b1471cebc18fc9af2ac1de0. Next run: deploy main first.
+- Still flagged by the accessibility check, not changed: the hidden booking pop-up can still be reached with the Tab key (that's the booking form, so it needs Harshil's OK); two links in the generated Goodyear section aren't underlined (that section is rebuilt by build_goodyear.py).
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute; Netlify also unavailable). Mirror checked: all 12 files came down.
+
 ## 2026-12-08
 - **Site 1 (Goodyear)**: the three homepage photos are now served as WebP (`site/media/hero-*.webp`, same pictures and size), about 200 KB lighter in total (794 KB to 592 KB); the JPGs are kept in the folder. Sitemap date updated to 2026-12-08. Why: the top of the page shows sooner on phones.
   Tested locally at 1366px and 390px: no console errors, no failed files, no overflow, both forms present. Committed bf05b58 (on top of yesterday's e0e723f). **NOT DEPLOYED**: the Netlify connector never connected again this run (2nd day). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so yesterday's robots.txt/sitemap and deal-heading changes are also not live. Next run: deploy main first.
