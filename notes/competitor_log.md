@@ -2,6 +2,20 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-10
+
+### Workshop competitors: what changed
+- **Tyrepower North Hobart** (55 Federal St): a stored copy of the store page loads again (Mon–Fri 8–5:30, weekends closed, phone quotes/bookings only, no deals, no tyre finder). Not confirmed whether the live page is still 404.
+- **Ultra Tune**: services page has online booking ("Book a Service"), says fixed-price quotes, but no published prices and no current specials. No Hobart-specific deal found.
+- **Bridgestone Select Hobart** (via AutoGuru listing): 6 months' free roadside assistance with every service, no end date shown.
+- **AutoGuru North Hobart tyres page**: lists Bullz Automotive (North Hobart and Moonah, 4.8), Specialist Auto Hobart, La Macchina, IndAus Auto & Tyres (Moonah), mycar New Town/Rosny, Goodyear Autocare Moonah; online quotes/booking, Afterpay/humm/Zip. No North Hobart tyre deals listed. Boost Auto Hub not seen on the part read.
+- Beaurepaires: no Australian December deal found in search (results were UK/US).
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- **whatsthedamage.com.au** Hobart web design cost guide (updated Dec 2026, national prices): small business site (5–10 pages) $1,490–$6,000, landing page $800–$3,000, redesign $1,190–$3,800, care plan $80–$200/month. No named providers.
+- No new Hobart designers or specials. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-09
 
 ### Workshop competitors: what changed
