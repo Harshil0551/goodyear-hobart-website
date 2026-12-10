@@ -2,6 +2,20 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-11
+
+### Workshop competitors: what changed
+- **No new Hobart deals found today.**
+- **Tyrepower** national specials: no change. Toyo Proxes CR1 / CR1 SUV buy 3 get 1 confirmed again for 1–31 Dec 2026 (participating stores, in-store only). Michelin gift card (up to $200) still listed; its page didn't load today. Site has a quote request form, tyre search by vehicle/size, Afterpay and Zip; no online booking or prices.
+- **Bob Jane**: Best Tyre Price Guarantee unchanged (match plus 10% of the difference, within 25 km, quote under 7 days old; excludes buy 3 get 1, gift cards, % off and alignment bundles). Tyre prices said to include fitting, balancing, disposal, valves and warranty. Site lets you pick a fitting date and time in the cart. The Kumho/Yokohama 35% Black Friday deal ended 30 Nov (fitting by 15 Dec).
+- mycar: no Australian December offer found in search (results were UK).
+- Not re-checked today: Bridgestone Select, Ultra Tune, Beaurepaires, JAX, independents.
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- **whatsthedamage.com.au** AI/static website guide for Hobart (verified 1 Dec 2026, national figures): landing page $500–$1,500, 5–10 page site $1,000–$4,000, rebuild from WordPress $1,500–$6,000, updates $80–$150/hour, hosting $8.46–$30/month.
+- No new Hobart designers or specials. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-10
 
 ### Workshop competitors: what changed
