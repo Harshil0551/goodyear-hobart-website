@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-12
+
+### Workshop competitors: what changed
+- **Bridgestone**: its offer pages now show a "We'll be back soon" maintenance notice (site taken offline as a precaution for cyber-security checks; stores open, phone 131 229). Customers can't see Bridgestone's deals or tyre prices online right now. A stored copy from 11 Dec still showed the six "4th tyre free" lines (December) and a general buy 3 get 1 on selected tyres, no dates. Search also lists a "up to $100 cash back on Turanza 6" page and a "4th tyre free on EV tyres" page; neither could be read, so dates and amounts unconfirmed.
+- No new Hobart deals found for mycar, Bob Jane, Tyrepower, Ultra Tune or Beaurepaires (search results were old or overseas).
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- **codingclave** (has a Hobart page, actually based in Lucknow, India; page updated 6 Oct 2026): WordPress sites A$900–4,300, custom sites A$1,200–6,900, online stores from A$2,400 (ex GST), hosting/support plans A$80–240 a month, free scoping call, replies within one business day, no guarantees. No repair service listed.
+- No new Hobart designers or specials. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-11
 
 ### Workshop competitors: what changed

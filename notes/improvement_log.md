@@ -3,6 +3,12 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-12
+- **Site 1 (Goodyear)**: seven sub-headings that jumped from a main heading straight to the smallest level now sit at the right level (h4 to h3): "New customers", "Our members", "Part not in stock?", "What we check", "Pick your service", "Get your quote", "We do the rest". Their styles were extended to match, and before/after screenshots at 1366px and 390px are pixel-identical. Sitemap date 2026-12-12. Why: screen-reader users and search engines get a tidy page outline.
+  Tested locally at 1366px and 390px: no console errors, no failed files, no overflow, both forms present. **NOT DEPLOYED**: the Netlify connector refused its sign-in again (6th day running). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so the changes from 7–12 Dec are waiting (robots.txt still 404 on the live site). Next run: deploy main first.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site; booking and enquiry forms still in the live page.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute; Netlify also unavailable). Mirror checked: all 12 files came down, quote form still in the page, two phone screenshots still have empty alt text.
+
 ## 2026-12-11
 - **Site 1 (Goodyear)**: the deals countdown is now marked as a timer with a label ("Time left until these deals end on 31 December 2026"). No visual change. Why: screen readers now say what the ticking numbers are, and don't announce every second. Sitemap date 2026-12-11.
   Tested locally at 1366px and 390px: no console errors, no failed files, no overflow, both forms present. **NOT DEPLOYED**: the Netlify connector refused its sign-in again (5th day running). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so the changes from 7–11 Dec are waiting (robots.txt still 404 on the live site). Next run: deploy main first.
