@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-13
+
+### Workshop competitors: what changed
+- **Bridgestone**: website still down for the 2nd day ("We'll be back soon", security checks; stores open, phone 131 229). Offers pages, the Turanza 6 cashback and Alenza cashback pages, and the Bridgestone Select Hobart store page all show only the notice. Their customers still can't see deals or tyre prices online.
+- No new Hobart Christmas or December service specials found in search (results were AutoGuru listing pages only).
+- Not re-checked today: Bob Jane, Tyrepower, mycar, Ultra Tune, Beaurepaires, JAX, independents (no change expected; last checked 8–11 Dec).
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- No new Hobart designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-12
 
 ### Workshop competitors: what changed

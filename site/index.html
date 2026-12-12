@@ -1170,7 +1170,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
       <div class="mem-toggle" id="memToggle" role="switch" aria-checked="false" tabindex="0"><span class="sw" id="memSw"></span>Show member savings</div>
     </div>
     <div class="prod-grid" id="prodGrid"></div>
-    <button class="btn btn-o mob-only mob-more hidden" id="prodMore" type="button"></button>
+    <button class="btn btn-o mob-only mob-more hidden" id="prodMore" type="button" aria-controls="prodGrid" aria-expanded="false"></button>
     <div class="addon rv" style="margin-top:22px"><div><b>Can't find your part, or it's out of stock?</b><span>Sorry about that. Tell us your car and the part you need, and we'll source it from our suppliers as quickly as we can and keep you posted.</span></div>
       <button class="btn btn-b btn-sm" data-enquire="Find a part" data-topic="Find a part">Find my part</button></div>
     <div class="addon rv" style="margin-top:14px"><div><b>Farm, earthmover &amp; industrial tyres</b><span>We can supply agricultural, earthmover and industrial tyres to any customer on request, subject to availability.</span></div>
@@ -1759,6 +1759,7 @@ function renderShop(){
   const n=$("#prodGrid").children.length, all=$("#prodGrid").classList.contains("all");
   $("#prodMore").textContent = all ? "Show fewer" : `Show all ${n} brands & products`;
   $("#prodMore").classList.toggle("hidden", n<=6);
+  $("#prodMore").setAttribute("aria-expanded", all);
 }
 renderShop();
 $("#prodMore").addEventListener("click",()=>{const g=$("#prodGrid");const open=g.classList.toggle("all");renderShop();if(!open)g.scrollIntoView({block:"start"});});
