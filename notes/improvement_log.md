@@ -3,6 +3,12 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-14
+- **Site 1 (Goodyear)**: the Google map now has a proper name for screen readers ("Map showing Goodyear Auto Care Hobart, 94–96 Brisbane St, Hobart TAS 7000") instead of just "Map". No visual change. Sitemap date 2026-12-14. Why: screen-reader users know what the map shows before they enter it.
+  Tested locally at 1366px and 390px: no console errors, no overflow, both forms present. **NOT DEPLOYED**: the Netlify connector refused its sign-in again (8th day running). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so the changes from 7–14 Dec are waiting (robots.txt still 404 on the live site). Next run: deploy main first.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site under "Get road-trip ready"; booking and enquiry forms still in the live page.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute; Netlify also unavailable). Mirror checked: all 12 files came down, none empty, quote form still in the page.
+
 ## 2026-12-13
 - **Site 1 (Goodyear)**: the "Show all brands & products" button on phones now tells screen readers whether the list is open or closed (aria-expanded) and which list it controls. No visual change. Sitemap date 2026-12-13. Why: screen-reader users hear "collapsed/expanded" when they tap it.
   Tested locally at 1366px and 390px: no console errors, no failed files, no overflow, button toggles correctly, both forms present. **NOT DEPLOYED**: the Netlify connector refused its sign-in again (7th day running). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so the changes from 7–13 Dec are waiting (robots.txt still 404 on the live site). Next run: deploy main first.

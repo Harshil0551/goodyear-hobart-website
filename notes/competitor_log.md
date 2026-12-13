@@ -2,6 +2,18 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-14
+
+### Workshop competitors: what changed
+- **Bridgestone**: Bridgestone Select Hobart store page still shows the "We'll be back soon" notice (3rd day; stores open, phone 131 229). Their deals and tyre prices are still not visible online.
+- **Tyrepower North Hobart** store page: 404 again. **Bob Jane** /deals address: 404 (deals not re-read).
+- No new Hobart Christmas or December service specials found in search (AutoGuru listing pages only).
+- Not re-checked today: mycar, Ultra Tune, Beaurepaires, JAX, independents.
+- Still no Hobart competitor publishes an alignment, logbook or "service from" price.
+
+### IT / web design: what changed
+- No new Hobart designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-13
 
 ### Workshop competitors: what changed
