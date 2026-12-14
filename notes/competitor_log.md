@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-15
+
+### Workshop competitors: what changed
+- **Bridgestone**: website still down (4th day, "We'll be back soon"; stores open, phone 131 229). Store page and the Ecopia and EV "4th tyre free" offer pages show only the notice, so their deals and prices are still not visible online.
+- **Tyrepower North Hobart**: only a stored copy (date unknown) loads: Mon–Fri 8–5:30, weekends closed, phone to quote/book, no deals, no online booking.
+- **AutoGuru Hobart CBD tyres listing**: Specialist Auto Hobart 4.4 (166), La Macchina 4.8 (174), Sparco Auto Parts & Tyres 4.8 (102, new name for this log), AutoTechnik 4.5 (15), ATS Automotive 5.0 (6), Bridgestone Select Hobart 4.5 (15). Sample recent quotes shown: tyre rotation $50, front wheel alignment $88. Goodyear Autocare Hobart listed with no rating shown (from a summary of the page, less reliable). No deals listed.
+- No new Hobart Christmas or December service specials found in search.
+- Not re-checked today: Bob Jane, mycar, Ultra Tune, Beaurepaires, JAX, other independents.
+- Still no Hobart competitor publishes its own alignment, logbook or "service from" price on its website.
+
+### IT / web design: what changed
+- No new Hobart designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-14
 
 ### Workshop competitors: what changed

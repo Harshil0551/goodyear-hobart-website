@@ -127,8 +127,8 @@ a.pill{text-decoration:none;transition:background .2s}a.pill:hover{background:rg
 /* finder bar */
 .finder{position:relative;z-index:5;margin-top:-70px}
 .finder-card{background:#fff;border-radius:18px;box-shadow:var(--shadow2);border:1px solid var(--line);padding:22px 26px;display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center}
-.finder-card h3{font-size:26px;text-transform:uppercase;line-height:1}
-.finder-card h3 small{display:block;font-family:"Barlow";font-size:13px;font-weight:600;color:var(--muted);text-transform:none;margin-top:4px;letter-spacing:0}
+.finder-card h2{font-size:26px;text-transform:uppercase;line-height:1;font-weight:700}
+.finder-card h2 small{display:block;font-family:"Barlow";font-size:13px;font-weight:600;color:var(--muted);text-transform:none;margin-top:4px;letter-spacing:0}
 .finder-fields{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 label{display:block;font-weight:700;font-size:12px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
 input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px 13px;border:1.5px solid #d5dcea;border-radius:10px;background:#fff;color:var(--ink);transition:border-color .15s,box-shadow .15s}
@@ -221,7 +221,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue2);b
 .det ul{list-style:none;margin:14px 0 22px;flex:1}
 .det li{padding:7px 0;border-bottom:1px solid #f0f2f6;font-size:15px;display:flex;gap:10px}
 .det li::before{content:"✓";color:var(--blue2);font-weight:800}
-.save-badge{display:inline-flex;align-items:center;gap:6px;background:#e8f7ef;color:var(--green);font-weight:700;font-size:13px;padding:5px 10px;border-radius:6px;align-self:flex-start}
+.save-badge{display:inline-flex;align-items:center;gap:6px;background:#e8f7ef;color:#0d7f45;font-weight:700;font-size:13px;padding:5px 10px;border-radius:6px;align-self:flex-start}
 
 .addon{margin-top:22px;background:#fff;border:1.5px dashed #b9c7e3;border-radius:16px;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .addon b{display:block;font-family:"Barlow Condensed";font-size:22px;text-transform:uppercase;color:var(--navy)}
@@ -748,7 +748,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 <section class="finder">
   <div class="wrap">
     <div class="finder-card rv">
-      <h3>Find my tyres<small>Size is on your tyre's sidewall, e.g. 205/55R16</small></h3>
+      <h2>Find my tyres<small>Size is on your tyre's sidewall, e.g. 205/55R16</small></h2>
       <div class="finder-fields">
         <div><label for="fw">Width</label><select id="fw"></select></div>
         <div><label for="fp">Profile</label><select id="fp"></select></div>
