@@ -2,6 +2,18 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-16
+
+### Workshop competitors: what changed
+- **Bridgestone**: website still down (5th day, "We'll be back soon"; stores open, phone 131 229). Deals and prices still not visible online.
+- **Tyrepower North Hobart**: only a stored copy loads (date unknown): Mon–Fri 8–5:30, weekends closed, phone to quote/book, no deals.
+- **AutoGuru, Goodyear Autocare Hobart listing**: "This supplier has not yet received any reviews" (0 reviews, no prices). Listed hours Mon–Fri 8–5, Sat 9–1:30. Nearby rated shops: La Macchina 4.8 (174), Specialist Auto Hobart 4.4 (166), Sparco 4.8 (102), Tazzy Tyres Rosny 4.9 (181), TJP Auto 4.8 (358), Goodyear Autocare Moonah 4.3 (8). Sample recent quotes on the Hobart CBD page: front alignment $88, rotation $50, alignment $99 (Rosny Park). No deals listed.
+- No new Hobart Christmas or December service specials found in search.
+- Not re-checked today: Bob Jane, mycar, Ultra Tune, Beaurepaires, JAX.
+
+### IT / web design: what changed
+- No new Hobart designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-15
 
 ### Workshop competitors: what changed

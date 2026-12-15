@@ -3,6 +3,13 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-16
+- **Site 1 (Goodyear)**: the two links in the note under the Goodyear warranties section (goodyear.com.au/warranty and /promotions) are now underlined, via one selector added to the main stylesheet (generated section and promotions data not touched). Why: links no longer rely on colour alone (axe "link-in-text-block").
+- **Site 1**: the offers ticker is now a named region and the phone Call/Book bar is a named navigation landmark ("Call or book"); it was a plain div, now a nav with the same class and buttons. Sitemap date 2026-12-16. Why: screen-reader users can find them; axe "region" warnings gone.
+  Tested locally at 1366px and 390px: no console errors, no overflow, both forms present; full-page before/after screenshots differ only in the two underlines. axe now flags only the booking pop-up (#wiz, needs Harshil's OK). **NOT DEPLOYED**: the Netlify connector refused its sign-in again (10th day running). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so the changes from 7–16 Dec are waiting. Next run: deploy main first.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site under "Get road-trip ready"; booking and enquiry forms still in the live page.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute; Netlify also unavailable). Mirror checked: all 12 files came down, none empty, no missing images, quote form still in the page, two phone screenshots still have empty alt text.
+
 ## 2026-12-15
 - **Site 1 (Goodyear)**: the green "Members save" badges in the detailing section are a shade darker (#0d7f45, the same green already used for member prices), so they pass the readability contrast standard (was 4.0:1, now 4.6:1). Why: easier to read on phones in sunlight; flagged by the automated accessibility check (axe).
 - **Site 1**: the "Find my tyres" heading is now a level-2 heading (was level 3 straight after the main heading). Styles set so it looks the same: before/after screenshots at 1366px and 390px are pixel-identical. Sitemap date 2026-12-15. Why: tidy page outline for screen readers and search engines.
