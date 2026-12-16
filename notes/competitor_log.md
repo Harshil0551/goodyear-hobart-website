@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-17
+
+### Workshop competitors: what changed
+- **Bridgestone**: website still down (6th day, "We'll be back soon", security checks; stores open, phone 131 229). Offers page and Bridgestone Select Hobart store page show only the notice, so deals, prices and hours are still not visible online.
+- **AutoGuru, Goodyear Autocare Hobart listing**: no change. Still "This supplier has not yet received any reviews"; hours Mon–Fri 8–5, Sat 9–1:30; payment cash/EFTPOS, Visa, Mastercard, Afterpay, humm, Zip; no prices or deals.
+- No new Hobart Christmas or December service specials found in search (AutoGuru listing pages only).
+- Not re-checked today: Bob Jane, Tyrepower, mycar, Ultra Tune, Beaurepaires, JAX, independents.
+
+### IT / web design: what changed
+- No new Hobart designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-16
 
 ### Workshop competitors: what changed
