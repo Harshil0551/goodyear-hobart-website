@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-18
+
+### Workshop competitors: what changed
+- **Bridgestone**: website is back up (was down 12–17 Dec). New deal: **30% off a set of 4** Turanza Serenity Plus or selected Potenza (Potenza Sport, Adrenalin RE005), 15–31 Dec 2026, participating stores, not with other offers. **4th tyre free** on Dueler A/T002, Ecopia, Firestone and Supercat now runs 1 Dec 2026 – 31 Jan 2027 (the Ecopia/Firestone/Supercat lines were 31 Dec before). Turanza Serenity Plus carries a 50,000 km wear life guarantee.
+- **mycar**: homepage now headlines "car service from $269" (first time a competitor near Hobart publishes a service price in this log), plus an air-con service push (regas, inspection, performance check), free tyre fitting, free standard balancing, free Tyre Care Plan, 12 months' free roadside with servicing, mobile tyre fitting.
+- **Tyrepower**: no change. Toyo buy 3 get 1 (December) and Michelin gift card up to $200 still listed.
+- **Bob Jane**: no new deal seen; homepage still shows buy 3 get 1 and 30%-off-a-set badges on selected tyres (dates not shown). /deals address still 404. Best Tyre Price Guarantee, Tyre Satisfaction Guarantee, Long Life Tyre Plan, Road Hazard Warranty unchanged.
+- No Hobart-specific Christmas service specials found in search.
+- Not re-checked today: Ultra Tune, Beaurepaires, JAX, independents.
+
+### IT / web design: what changed
+- No new Hobart designers or specials found. Price ladder unchanged (Web Alchemist from $650, Linxi from $900, Jezweb from $990, iDesign from $1,400).
+
 ## 2026-12-17
 
 ### Workshop competitors: what changed

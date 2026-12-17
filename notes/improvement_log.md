@@ -3,6 +3,12 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-18
+- **Site 1 (Goodyear)**: the business details Google reads (AutoRepair structured data) now include the opening hours already shown on the page (Mon–Fri 8:00–5:00, Sat 9:00–1:00, Sun closed). No visible change. Sitemap date 2026-12-18. Why: Google can show the right hours in search results.
+  Tested locally at 1366px and 390px: check_live RESULT: OK (no console errors, no CSP violations), no overflow, both forms present, structured data parses. **NOT DEPLOYED**: the Netlify connector refused its sign-in again (12th day running). Live site is still the old deploy, so the changes from 7–18 Dec are waiting (robots.txt still 404 live). Next run: deploy main first.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site under "Get road-trip ready"; booking and enquiry forms still in the live page.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute; Netlify also unavailable). Mirror checked: all 12 files came down, none empty, quote form still in the page, two phone screenshots still have empty alt text.
+
 ## 2026-12-17
 - **Site 1 (Goodyear)**: the "how to book" video's cover picture is now a WebP copy (`site/media/how-to-book-poster.webp`, 27 KB, was a 53 KB JPG; same picture, same size; the JPG is kept). Sitemap date 2026-12-17. Why: a bit less to download on phones.
   Tested locally at 1366px and 390px: check_live RESULT: OK (no console errors, no CSP violations), no failed files, no overflow, both forms present, cover picture loads. **NOT DEPLOYED**: the Netlify connector refused its sign-in again (11th day running). Live site is still deploy 6b1471cebc18fc9af2ac1de0, so the changes from 7–17 Dec are waiting (robots.txt still 404 on the live site). Next run: deploy main first.
