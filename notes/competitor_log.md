@@ -2,6 +2,23 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-19
+
+### Workshop competitors: what changed
+- **mycar**: no change. Still "car service from $269", air-con service push, free fitting and standard balancing, free Tyre Care Plan, 12 months' free roadside with servicing, rego/vehicle/size tyre finder, online book and pay, Zip, Flybuys, Trustpilot rating shown (134,535 reviews).
+- **Tyrepower**: no change. Specials page lists only Toyo December buy 3 get 1 and the Michelin gift card (up to $200).
+- **Bob Jane**: no new deal. Homepage shows per-tyre prices ($110 to $444 a tyre) and set-of-4 offers ($100 cashback, $150 eGift card), dates not shown.
+- No Hobart Christmas service specials found in search (results were overseas).
+- Not re-checked today: Bridgestone (30% off a set to 31 Dec, 4th tyre free to 31 Jan, logged 18 Dec), Ultra Tune, Beaurepaires, JAX, independents.
+
+### IT / web design: what changed
+- New names from search results (snippets only, pages not opened):
+  - **Shopfront Studio** (Hobart page): websites from $997 + GST, local SEO included, no monthly fee, no lock-in, client owns domain and code.
+  - **Strong Digital** (Hobart page): fixed-price sites and online stores from $6,500 + GST, 12 months' care included.
+  - **CorePages** (Hobart page): $50 a month, no lock-in, live in 1–2 days, aimed at tradies.
+  - **my-it.com.au** blog: basic package from $900 + GST, standard from $3,200.
+- Price ladder now: Web Alchemist from $650, Linxi from $900, Jezweb from $990, Shopfront Studio from $997 + GST, iDesign from $1,400; subscription option CorePages $50 a month.
+
 ## 2026-12-18
 
 ### Workshop competitors: what changed
