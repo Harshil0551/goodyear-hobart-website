@@ -3,6 +3,11 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-20
+- **Site 1 (Goodyear)**: no new change today. The Netlify connector refused its sign-in again (14th day running), so the tested changes from 7–18 Dec are still not live (robots.txt still 404 live). Held back new edits until the waiting batch can be deployed. Next run: deploy main first.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site under "Get road-trip ready"; booking and enquiry forms still in the live page.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute; Netlify also unavailable). Mirror checked: all 12 files came down, none empty, quote form still in the page, two phone screenshots still have empty alt text.
+
 ## 2026-12-19
 - **Site 1 (Goodyear)**: no new change today. The Netlify connector refused its sign-in again (13th day running), so the tested changes from 7–18 Dec are still not live (robots.txt still 404 live). Held back new edits so the waiting batch doesn't keep growing untested on the live server. Next run: deploy main first.
 - **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site under "Get road-trip ready"; booking and enquiry forms still in the live page.

@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-20
+
+### Workshop competitors: what changed
+- **Ultra Tune**: homepage (updated 27 Nov) shows no deal and no prices; online booking, store finder by suburb/postcode, "no hidden costs", nationwide warranty. No change.
+- **Bridgestone**: old /offers address now 404 (site rebuilt after the outage); deals not re-read. Last known: 30% off a set of 4 selected tyres to 31 Dec, 4th tyre free on selected lines to 31 Jan 2027 (logged 18 Dec).
+- **Beaurepaires**: promotions page would not load (certificate error at their host). Not read.
+- No Hobart Christmas service specials found in search (AutoGuru listing pages only).
+- Not re-checked today: mycar, Tyrepower, Bob Jane (checked 19 Dec, no change), JAX, independents.
+
+### IT / web design: what changed
+- **WP Creative** (Sydney agency with a Hobart page, updated 23 Nov): WordPress design at about $99 an hour + GST, maintenance packages, emergency support, free consultation; page data lists a $9,995 offer. Not a budget competitor.
+- Price ladder unchanged otherwise (Web Alchemist from $650, Linxi from $900, Jezweb from $990, Shopfront Studio from $997 + GST, iDesign from $1,400; CorePages $50 a month).
+
 ## 2026-12-19
 
 ### Workshop competitors: what changed
