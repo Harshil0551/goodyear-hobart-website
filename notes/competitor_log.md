@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-21
+
+### Workshop competitors: what changed
+- **Bridgestone**: offers changed. Turanza Serenity Plus and selected Potenza now show **4th tyre free** (was 30% off a set of 4, logged 18 Dec). Dates per their terms page: Ecopia, Turanza Serenity Plus, Firestone, Supercat to 31 Dec 2026; selected Potenza and Dueler A/T002 to 31 Jan 2027.
+- **JAX** (no Hobart store, Launceston/Tamar only): homepage shows free vehicle inspection, save up to $100 booking a service online, free roadside with selected services, buy-4 brand deals (Michelin up to $200 eGift card, Continental $300 cashback, Goodyear up to $100 cashback, Pirelli 25% off or up to $150 cashback, Dunlop/Falken 20% off, Laufenn 30% off, Bridgestone/Hankook 4th free); Finder "Most Trusted Car Servicing Chain 2026" award shown; buy now pay later. Dates not shown on the homepage.
+- **Beaurepaires**: promotions page still won't load (certificate error at their host, 2nd day).
+- Not re-checked today: mycar, Tyrepower, Bob Jane, Ultra Tune, independents.
+
+### IT / web design: what changed
+- **Digital Demand** (new to this log, Greater Hobart): fixed-price website packages from $450; also branding, social content, hosting (search snippet only). Now the cheapest published starting price in the ladder.
+- A Facebook group post advertises Hobart small-business websites from $499 (poster not named in the snippet).
+- Price ladder now: Digital Demand from $450, (unnamed FB) $499, Web Alchemist from $650, Linxi from $900, Jezweb from $990, Shopfront Studio from $997 + GST, iDesign from $1,400; CorePages $50 a month.
+
 ## 2026-12-20
 
 ### Workshop competitors: what changed
