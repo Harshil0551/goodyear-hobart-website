@@ -3,6 +3,12 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-22
+- **Site 1 (Goodyear)**: the Netlify connector worked again, so the tested batch from 7–18 Dec is now **live** (robots.txt and sitemap.xml, screen-reader deal headings, WebP photos and video cover, heading order, contrast and underline fixes, ticker/call-bar landmarks, map name, countdown label, opening hours in structured data). No new edit today, so the 15-day backlog went out on its own. Why: those changes were sitting untested on the live server.
+  Deployed as 6b298a13ed1cff41a1cd1397. Local and live checks at 1366px and 390px: check_live RESULT: OK (no console errors, no CSP violations), no overflow, both forms in the page; robots.txt and sitemap.xml now 200; security headers present; booking and enquiry forms still listed in Netlify. Previous deploy: 6b1471cebc18fc9af2ac1de0.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) show on the live site in the ticker and deals section. 9 days left.
+- **Site 2 (Hobart IT Services)**: not changed (still waiting on Harshil's OK to restore the quote form's Netlify attribute). Mirror checked: all 12 files came down, none empty, quote form in the page, two phone screenshots still have empty alt text. Netlify lists the quote form with 3 submissions (last 6 Dec).
+
 ## 2026-12-21
 - **Site 1 (Goodyear)**: no new change today. The Netlify connector refused its sign-in again (15th day running), so the tested changes from 7–18 Dec are still not live (robots.txt still 404 live). Held back new edits until the waiting batch can be deployed. Next run: deploy main first.
 - **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show on the live site under "Get road-trip ready" and in the ticker; booking and enquiry forms still in the live page. 10 days left; the page hides them by itself after 31 Dec.

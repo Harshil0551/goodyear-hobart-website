@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-22
+
+### Workshop competitors: what changed
+- **mycar**: no change (car service from $269, A/C service push, free Tyre Care Plan, 12 months' free roadside with servicing, mobile tyre fitting).
+- **Tyrepower**: no change (Toyo December buy 3 get 1, Michelin gift card up to $200). Site now lists a Canstar Blue 2026 customer-satisfaction award.
+- **Bob Jane**: no new deal; rego/size tyre finder, set-of-4 discounts on selected tyres (dates not shown), Best Tyre Price Guarantee, Tyre Satisfaction Guarantee, Long Life Tyre Plan, Road Hazard Warranty unchanged.
+- **Beaurepaires**: promotions page still fails (certificate error, 3rd day).
+- Not re-checked today: Bridgestone (checked 21 Dec), Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- **whatsthedamage.com.au** Hobart cost guide (updated 11 Dec): small business site $1,490–$6,000, landing page $800–$3,000, redesign $1,190–$3,800, custom $6,000–$15,000. Useful as the "typical" range; the budget end (Digital Demand $450, FB $499, Web Alchemist $650) sits well below it.
+- Price ladder unchanged otherwise.
+
 ## 2026-12-21
 
 ### Workshop competitors: what changed
