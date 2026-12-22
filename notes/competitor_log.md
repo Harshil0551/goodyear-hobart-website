@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-23
+
+### Workshop competitors: what changed
+- **Bridgestone**: offers changed again. **Turanza Serenity Plus: 30% off when you buy 4** and **selected Potenza: 30% off**, both running 15–31 Dec 2026 (per the banner file names; terms page not opened). Was "4th tyre free" on these two (logged 21 Dec). Still 4th tyre free on Ecopia, Dueler A/T002, Supercat and Firestone (end dates as logged 21 Dec). Site shows Trustpilot 4.8 from 26,424 reviews, rego/size/vehicle tyre finder, Afterpay/Zip/Latitude, Tyre Price Promise, Wear Life Guarantee, Road Hazard Warranty.
+- **Beaurepaires**: promotions page still fails (certificate error, 4th day).
+- No Hobart Christmas/New Year service specials found in search (AutoGuru listing pages only). JAX's search hit was its Jan 2026 catalogue (old).
+- Not re-checked today: mycar, Tyrepower, Bob Jane (checked 22 Dec), Ultra Tune, independents.
+
+### IT / web design: what changed
+- No new names or prices in today's search (whatsthedamage Hobart guide, codingclave and Gemma Saltmarsh pages already logged). Price ladder unchanged: Digital Demand from $450, (unnamed FB) $499, Web Alchemist from $650, Linxi from $900, Jezweb from $990, Shopfront Studio from $997 + GST, iDesign from $1,400; CorePages $50 a month.
+
 ## 2026-12-22
 
 ### Workshop competitors: what changed
