@@ -1325,7 +1325,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 <nav class="mbar" aria-label="Call or book"><a class="c" href="tel:0362343787">📞 Call</a><button class="b" data-open-book>Book Now</button></nav>
 
 <!-- ================= BOOKING WIZARD ================= -->
-<div class="wiz" id="wiz" aria-hidden="true">
+<div class="wiz" id="wiz" inert aria-hidden="true">
   <div class="wiz-panel" role="dialog" aria-modal="true" aria-labelledby="wizTitle">
     <div class="wiz-main">
       <div class="wiz-top">
@@ -1901,14 +1901,37 @@ $("#wSvc").innerHTML = SERVICES.map(s=>`<button class="opt" data-svc="${s.id}"><
 $("#wPpiOpts").innerHTML = PPI.map(x=>`<button class="opt" data-ppi="${x.id}"><span>${x.name}<small>${x.price!=null?money(x.price):"Quote by text/email"}</small></span></button>`).join("");
 $("#wDetOpts").innerHTML = DETAILING.map(d=>`<button class="opt" data-pkg="${d.id}"><span>${d.name}<small>${money(d.price)}</small></span></button>`).join("");
 
+let bookingOpener=null, bookingBackground=[];
 function openWiz(serviceId,pkg){
+  const dialog=$("#wiz");
+  if(!dialog.classList.contains("open")){
+    bookingOpener=document.activeElement;
+    bookingBackground=[...document.body.children].filter(el=>el!==dialog && !el.inert && !el.matches("script,style,link"));
+  }
   if (serviceId) setService(serviceId);
   if (pkg && serviceId==="ppi") setPpi(pkg);
   else if (pkg && serviceId==="inspect"){ const sel=$("#wTb"); sel.value=[...sel.options].some(o=>o.value===pkg)?pkg:"Other / parts"; summary(); }
   else if (pkg) setPkg(pkg);
-  go(1); $("#wiz").classList.add("open"); $("#wiz").setAttribute("aria-hidden","false"); document.body.classList.add("lock");
+  go(1);
+  dialog.inert=false;
+  dialog.classList.add("open");
+  dialog.setAttribute("aria-hidden","false");
+  document.body.classList.add("lock");
+  $("#wizClose").focus({preventScroll:true});
+  bookingBackground.forEach(el=>el.inert=true);
 }
-function closeWiz(){ $("#wiz").classList.remove("open"); $("#wiz").setAttribute("aria-hidden","true"); document.body.classList.remove("lock"); }
+function closeWiz(){
+  const dialog=$("#wiz");
+  if(!dialog.classList.contains("open")) return;
+  bookingBackground.forEach(el=>el.inert=false);
+  bookingBackground=[];
+  document.body.classList.remove("lock");
+  dialog.classList.remove("open");
+  dialog.inert=true;
+  if(bookingOpener?.isConnected) bookingOpener.focus({preventScroll:true});
+  bookingOpener=null;
+  dialog.setAttribute("aria-hidden","true");
+}
 function setService(id){
   st.service=id; $$("#wSvc .opt").forEach(o=>o.classList.toggle("on",o.dataset.svc===id));
   $("#wTyre").classList.toggle("hidden",id!=="tyres"&&id!=="inspect"); $("#wDet").classList.toggle("hidden",id!=="detailing"); $("#wPpi").classList.toggle("hidden",id!=="ppi");
