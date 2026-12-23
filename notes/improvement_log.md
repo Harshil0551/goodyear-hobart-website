@@ -3,6 +3,15 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-24
+- **Site 1 (Goodyear)**: the site icon is now real files (`/favicon.svg`, `/favicon.ico`, `/apple-touch-icon.png`, same yellow-ring artwork) instead of being written inside the page. Sitemap date 2026-12-24. Why: Google can't use an icon written into the page, so search results showed a blank icon; iPhones saving the site to the home screen now get a proper icon; browsers stop getting a "not found" for /favicon.ico.
+  Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, axe flags only the booking pop-up #wiz as before). Deployed as 6b2c2d697dec94526e9ada90 (commit 9e18008); check_live RESULT: OK; the three icon files return 200 live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b2adc4fb7527f70eb68410f.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show live in the ticker and deals section. 7 days left; the page hides them by itself after 31 Dec.
+- **Site 2 (Hobart IT Services)**: added business details for Google (ProfessionalService structured data: name, web address, email, phone, Hobart / Australia-wide, and the page's own description; all already on the page). Why: helps Google show the business correctly in local results.
+- **Site 2**: the sideways-scrolling price comparison table can now be scrolled with a keyboard (it is a named, focusable region "How the price stacks up"). No visual change. Why: fixes axe "scrollable-region-focusable" on phones.
+  Mirror: all 21 files came down (sample/work pages moved back to folder/index.html; sitemap.xml fetched separately). Restored `data-netlify="true" netlify-honeypot="bot-field"` on #qf. Deployed as 6b2c2dfc685e69533d5a178d; all 20 site paths return 200 live, structured data and region present, one form-name field, no console errors or overflow at 1366/390px; quote form still listed (9 fields, honeypot on, 3 submissions, last 6 Dec). Previous deploy: 6b2adc7d3a0003efe889731b.
+- No new form submissions on either site since the 22 Dec enquiry.
+
 ## 2026-12-23
 - **Site 1 (Goodyear)**: the business details Google reads (AutoRepair structured data) now include the site logo and the same one-line description already used as the page's Google description. No visible change. Sitemap date 2026-12-23. Why: gives Google a logo and summary to show for the business.
   Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, structured data parses; axe flags only the booking pop-up #wiz as before). Deployed as 6b2adc4fb7527f70eb68410f (commit a3531c7); check_live RESULT: OK; security headers present; booking and enquiry forms still listed. Previous deploy: 6b298a13ed1cff41a1cd1397.

@@ -2,6 +2,22 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-24
+
+### Workshop competitors: what changed
+- **Bob Jane T-Marts**: new **Kumho Summer Sale**, running December 2026 – January 2027 (per the collection names): 30% off Kumho Ecowing ES31 and 20% off the Kumho KC53 LT range, on a set of 4. Pirelli up to $150 cashback (December 2026) still on. Deals page shows set-of-4 prices with a countdown ("ends in 8 days"); buy 3 get 1 lines carry a $25 fitting fee. Old /promotions address still 404.
+- **Tyrepower**: no change (Toyo CR1 buy 3 get 1, 1–31 Dec 2026).
+- **mycar**: website down for maintenance (503) this morning; not checked.
+- **Beaurepaires**: promotions page still fails (certificate error, 5th day).
+- No Hobart New Year service specials found (search returned only US shops).
+- Not re-checked today: Bridgestone (checked 23 Dec), Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- **iDesign Websites** now publishes a price page: starter WordPress site **$1,600** (was logged as from $1,400, a June 2025 figure), extra pages $140, online store $800, website care plan from $12 (search snippet).
+- New to the log: **Hobart Digital**: websites from $1,450, "average small business site about $1,750" (search snippet).
+- New to the log: **PresenceOS** (Hobart cost guide 2026): build-only from $795 plus hosting from $52 a month; managed plans from $179 a month (search snippet).
+- Price ladder now: Digital Demand from $450, (unnamed FB) $499, Web Alchemist from $650, PresenceOS $795, Linxi from $900, Jezweb from $990, Shopfront Studio from $997 + GST, Hobart Digital from $1,450, iDesign from $1,600; CorePages $50 a month. Hobart IT Services shows from $390.
+
 ## 2026-12-23
 
 ### Workshop competitors: what changed
