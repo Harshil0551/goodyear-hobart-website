@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-25
+
+### Workshop competitors: what changed
+- **Tyrepower**: deals unchanged (Toyo CR1 buy 3 get 1, December; Michelin gift card up to $200). New on their site data: **Quality Service Awards 2027** Gold (tyre servicing centres) and Silver (independent car servicing), alongside Canstar Blue 2026.
+- **Bridgestone**: no change (30% off 4 Turanza Serenity Plus / selected Potenza to 31 Dec; 4th tyre free on Ecopia, Dueler A/T002, Firestone, Supercat; dates as logged 21 Dec).
+- **mycar**: website still down for maintenance (503), 2nd day; bookings by phone only.
+- **Bob Jane**: no Boxing Day deal found. The 35% off Kumho/Yokohama search hit was the Black Friday early-bird (1 Oct – 30 Nov, ended).
+- **Beaurepaires**: promotions page still fails (certificate error, 6th day).
+- Not re-checked today: Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- No new Hobart names or prices in today's search (whatsthedamage, codingclave, Gemma Saltmarsh already logged). Price ladder unchanged from 24 Dec.
+
 ## 2026-12-24
 
 ### Workshop competitors: what changed

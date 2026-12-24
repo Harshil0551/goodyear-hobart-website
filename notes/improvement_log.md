@@ -3,6 +3,14 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-25
+- **Site 1 (Goodyear)**: added two answers to "Questions? Answered." (and to the FAQ data Google reads): "Do you test and replace car batteries?" and "Do you replace brake pads and rotors?". Wording taken from the existing Batteries and Brakes service cards and the members' 10% off parts and labour. Sitemap date 2026-12-25. Why: people search these questions, and mycar advertises batteries; now our page answers them.
+  Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, axe clean, FAQ data parses with 14 questions). Deployed as 6b2d7efb02f37b135905cc27 (commit 12ef7fb); check_live RESULT: OK; new answers live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b2c5aa78cd1070844410987.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show live. 6 days left; the page hides them by itself after 31 Dec.
+- **Site 2 (Hobart IT Services)**: the light grey used for small notes and captions (`--mute`) is darker (#8a8a83 to #6b6b65), so 21 bits of small text (price notes, captions, the 3D plan labels) now pass the readability contrast standard (was 3.1:1, now 4.7:1). Why: easier to read on phones; flagged by axe.
+  Mirror: all 21 files came down (sample/work pages moved back to folder/index.html; robots.txt and sitemap.xml fetched separately). Restored `data-netlify="true" netlify-honeypot="bot-field"` on #qf. Deployed as 6b2d7f764a501ddd5f2706bf; all 20 site paths return 200 live, change live, one form-name field, no console errors or overflow at 1366/390px; quote form still listed (9 fields, honeypot on, 3 submissions, last 6 Dec). Previous deploy: 6b2c2dfc685e69533d5a178d.
+- No new form submissions on either site since the 22 Dec enquiry.
+
 ## 2026-12-24
 - **Codex follow-up, Goodyear**. Published 6b2c5aa78cd1070844410987 (source 8b592e2). Rollback 6b2c2d697dec94526e9ada90. Closed booking dialog now inert. Opening moves focus inside and disables background interaction until close. Escape and close return keyboard focus to the opener. Chromium at 390 and 1366 passed on source and the freshly downloaded production page, including selecting detailing and advancing without submission. Netlify still lists both forms. Security headers, icons, robots and sitemap rechecked. No pricing or promotion changes.
 - **Hobart IT**. Verified 6b2c2dfc685e69533d5a178d. All 21 paths returned 200. Local simulations on the downloaded page passed for quote validation, failure, retry and success at both widths. No email delivery test. Neither site has new entries since the 23 Dec check.
