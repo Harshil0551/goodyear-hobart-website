@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-26
+
+### Workshop competitors: what changed
+- **Bridgestone**: website in maintenance again; **online bookings unavailable, phone only** (131 229). Offer list unchanged: 30% off selected Potenza and Turanza Serenity Plus; 4th tyre free on Dueler A/T002, Ecopia, Firestone, Supercat (dates as logged 21 Dec; terms page not readable today).
+- **Tyrepower**: no change (Toyo December buy 3 get 1; Michelin gift card up to $200, Nov–Dec). No published prices; quote form, tyre search, Afterpay/Zip.
+- **mycar** (Hobart tyres page): back up; no named deal, no prices; rego tyre finder, online buy and book, Tyre Care Plan, Zip.
+- **Bob Jane**: no Boxing Day deal found; the 35% Kumho/Yokohama deal is confirmed expired (ended 30 Nov). Kumho Summer Sale (logged 24 Dec) not re-read.
+- No Hobart Boxing Day tyre/service specials found in search (Supercheap Auto parts sales only).
+- Not re-checked today: Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- No new Hobart names, prices or holiday specials in today's search. Price ladder unchanged from 24 Dec.
+
 ## 2026-12-25
 
 ### Workshop competitors: what changed

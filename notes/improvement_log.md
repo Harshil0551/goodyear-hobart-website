@@ -3,6 +3,14 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-26
+- **Site 1 (Goodyear)**: added "Do you do wheel alignments?" to "Questions? Answered." and to the FAQ data Google reads (now 15 questions). Wording from the existing Wheel alignment service card, the booking form's "add alignment" option, the quote-before-work answer and the members' free alignment with 4 tyres. No price given (the site has none). Sitemap date 2026-12-26. Why: people search this, and no Hobart competitor answers it on their page.
+  Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, FAQ data parses). Deployed as 6b2ed084516a5f56d4d00a6f (commit 33cedf3); check_live RESULT: OK; new answer live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b2d7efb02f37b135905cc27.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show live. 5 days left; the page hides them by itself after 31 Dec.
+- **Site 2 (Hobart IT Services)**: added FAQ structured data (FAQPage) built word for word from the 7 questions already on the page. No visible change. Why: helps Google and AI search tools pick up the answers (outsourcing, timing, fixing other people's sites, Google ranking).
+  Mirror: all 21 files came down (sample/work pages moved back to folder/index.html; robots.txt and sitemap.xml fetched separately). Restored `data-netlify="true" netlify-honeypot="bot-field"` on #qf. Tested at 1366/390px (no console errors, no overflow, quote form present, both JSON-LD blocks parse). Deployed as 6b2ed0aea5a9e17e083ade72; all 20 site paths return 200 live, FAQPage live, one form-name field; quote form still listed (9 fields, honeypot on, 3 submissions, last 6 Dec). Previous deploy: 6b2d7f764a501ddd5f2706bf.
+- No new form submissions on either site since the 22 Dec enquiry.
+
 ## 2026-12-25
 - **Site 1 (Goodyear)**: added two answers to "Questions? Answered." (and to the FAQ data Google reads): "Do you test and replace car batteries?" and "Do you replace brake pads and rotors?". Wording taken from the existing Batteries and Brakes service cards and the members' 10% off parts and labour. Sitemap date 2026-12-25. Why: people search these questions, and mycar advertises batteries; now our page answers them.
   Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, axe clean, FAQ data parses with 14 questions). Deployed as 6b2d7efb02f37b135905cc27 (commit 12ef7fb); check_live RESULT: OK; new answers live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b2c5aa78cd1070844410987.
