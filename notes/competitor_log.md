@@ -5,6 +5,7 @@ Short factual notes from the daily competitor watch. Newest first. Never copy co
 ## 2026-12-26
 
 ### Workshop competitors: what changed
+- **Codex follow-up on Bob Jane**. [Kumho ES31 summer sale terms](https://www.bobjane.com.au/collections/kumho-summer-sale-30-off-es31-december-2026-january-2027) confirm 7 December 2026 through 11:59 pm AEDT on 12 January 2027 for four selected ES31 tyres purchased together. This date applies to ES31 only. KC53 timing unconfirmed.
 - **Bridgestone**: website in maintenance again; **online bookings unavailable, phone only** (131 229). Offer list unchanged: 30% off selected Potenza and Turanza Serenity Plus; 4th tyre free on Dueler A/T002, Ecopia, Firestone, Supercat (dates as logged 21 Dec; terms page not readable today).
 - **Tyrepower**: no change (Toyo December buy 3 get 1; Michelin gift card up to $200, Nov–Dec). No published prices; quote form, tyre search, Afterpay/Zip.
 - **mycar** (Hobart tyres page): back up; no named deal, no prices; rego tyre finder, online buy and book, Tyre Care Plan, Zip.
