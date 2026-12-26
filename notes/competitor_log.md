@@ -5,6 +5,7 @@ Short factual notes from the daily competitor watch. Newest first. Never copy co
 ## 2026-12-27
 
 ### Workshop competitors: what changed
+- **Codex follow-up**. [Bob Jane KC53 LT terms](https://www.bobjane.com.au/collections/kumho-summer-sale-20-off-kc53-lt-range-december-2026-january-2027) confirm the four-tyre promotion runs from 7 December 2026 to 11:59 pm AEDT on 12 January 2027. This resolves the outstanding KC53 date from 26 December. No change to workshop offers.
 - **Tyrepower**: no change. Specials page still shows only Toyo CR1 December buy 3 get 1 and the Michelin gift card (up to $200, Nov–Dec). No January deals posted yet.
 - **Bridgestone**: website still in maintenance (3rd day running); online bookings unavailable, phone only (131 229). Offer list unchanged: 30% off selected Potenza and Turanza Serenity Plus; 4th tyre free on Dueler A/T002, Ecopia, Firestone, Supercat. A search hit for a "30% off selected Ecopia" page could not be read (maintenance page), so it is not confirmed.
 - **Bob Jane**: Kumho ES31 sale page could not be fetched today (fetch permission timed out). As logged 26 Dec, it runs to 12 Jan 2027.
