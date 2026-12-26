@@ -2,6 +2,18 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-27
+
+### Workshop competitors: what changed
+- **Tyrepower**: no change. Specials page still shows only Toyo CR1 December buy 3 get 1 and the Michelin gift card (up to $200, Nov–Dec). No January deals posted yet.
+- **Bridgestone**: website still in maintenance (3rd day running); online bookings unavailable, phone only (131 229). Offer list unchanged: 30% off selected Potenza and Turanza Serenity Plus; 4th tyre free on Dueler A/T002, Ecopia, Firestone, Supercat. A search hit for a "30% off selected Ecopia" page could not be read (maintenance page), so it is not confirmed.
+- **Bob Jane**: Kumho ES31 sale page could not be fetched today (fetch permission timed out). As logged 26 Dec, it runs to 12 Jan 2027.
+- No Hobart January/New Year tyre or service specials found in search (AutoGuru listing pages only).
+- Not re-checked today: mycar, Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- No new Hobart names, prices or holiday specials in today's search (whatsthedamage, codingclave, WP Creative, Passionates, Sites n Stores, Redback, Site Centre already logged). Price ladder unchanged from 24 Dec.
+
 ## 2026-12-26
 
 ### Workshop competitors: what changed

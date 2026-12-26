@@ -3,6 +3,14 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-27
+- **Site 1 (Goodyear)**: added "Do you supply farm, earthmover or industrial tyres?" to "Questions? Answered." and to the FAQ data Google reads (now 16 questions). Wording from the existing Farm, earthmover & industrial tyres line in Tyres & Parts and its "prices on request". No price given. Sitemap date 2026-12-27. Why: rural and trade customers search for this, and the answer was only in a small line.
+  Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, axe clean). Deployed as 6b302373140aba629e0d69cf (commit abab072); check_live RESULT: OK; new answer live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b2ed084516a5f56d4d00a6f.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show live. 4 days left; the page hides them by itself after 31 Dec.
+- **Site 2 (Hobart IT Services)**: the project title in the "Recent work" window at the top (#wt) is now a level-2 heading instead of level 3, with CSS added so it looks exactly the same (before/after screenshots at 1366px and 390px pixel-identical). Why: headings no longer skip a level after the main title (axe "heading-order" fixed), so screen-reader users get a clean outline.
+  Mirror: all 21 files came down (sample/work pages moved back to folder/index.html; robots.txt and sitemap.xml fetched separately). Restored `data-netlify="true" netlify-honeypot="bot-field"` on #qf. Deployed as 6b30239a9b5669700ee8f207; all 21 paths return 200 live, change live, no console errors or overflow at 1366/390px; quote form still listed (9 fields, honeypot on, 3 submissions, last 6 Dec). Previous deploy: 6b2ed0aea5a9e17e083ade72.
+- No new form submissions on either site since the 22 Dec enquiry.
+
 ## 2026-12-26
 - **Site 1 (Goodyear)**: added "Do you do wheel alignments?" to "Questions? Answered." and to the FAQ data Google reads (now 15 questions). Wording from the existing Wheel alignment service card, the booking form's "add alignment" option, the quote-before-work answer and the members' free alignment with 4 tyres. No price given (the site has none). Sitemap date 2026-12-26. Why: people search this, and no Hobart competitor answers it on their page.
   Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, FAQ data parses). Deployed as 6b2ed084516a5f56d4d00a6f (commit 33cedf3); check_live RESULT: OK; new answer live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b2d7efb02f37b135905cc27.
