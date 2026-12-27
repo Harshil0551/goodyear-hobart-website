@@ -2,6 +2,19 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-28
+
+### Workshop competitors: what changed
+- **Tyrepower**: no change. Specials page still shows only Toyo CR1 December buy 3 get 1 and the Michelin gift card (up to $200, Nov–Dec). No January deals posted yet.
+- **Bridgestone**: promotions page returns 503 (server unavailable), 4th day of outages. Offers as logged 27 Dec.
+- **Bob Jane**: /pages/deals now 404 (deals page moved). Kumho ES31 30% and KC53 LT 20% set-of-4 sale still runs to 12 Jan 2027 per its terms (logged 26–27 Dec); not re-read.
+- No Hobart January/New Year tyre or service specials found in search (AutoGuru/ProductReview listing pages only).
+- Not re-checked today: mycar, Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- **whatsthedamage.com.au** has a new Hobart "AI-built website" cost page (updated Dec 2026): typical $1,000–$4,000 for a done-for-you static site, landing pages $500–$1,500, rebuilds from WordPress $1,500–$6,000, static hosting often free. Hobart IT Services (from $390) sits below this range.
+- No new Hobart names or prices otherwise. Price ladder unchanged from 24 Dec.
+
 ## 2026-12-27
 
 ### Workshop competitors: what changed

@@ -3,6 +3,14 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-28
+- **Site 1 (Goodyear)**: added "Do you do car detailing?" to "Questions? Answered." and to the FAQ data Google reads (now 17 questions). Wording from the existing Car detailing section (External Car Wash, Mini Detail, Full Detail and what each includes), the booking extras (car wash, tyre cleaning) and the membership's member savings and 2 free car washes. No prices in the answer (it points to the section), so it can't go stale. Sitemap date 2026-12-28. Why: detailing was the only main service without an FAQ answer.
+  Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, axe clean, FAQ data parses). Deployed as 6b3173820ded840de1541d28 (commit 17c01ee); check_live RESULT: OK; new answer live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b302373140aba629e0d69cf.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show live. 3 days left; the page hides them by itself after 31 Dec.
+- **Site 2 (Hobart IT Services)**: the Lazy Brunch phone screenshot on the home page now uses a smaller copy (`img/lb-phone-sm.jpg`, 420px wide, 80 KB instead of 194 KB). It is shown at most 132px wide, so it looks the same. The original stays for the Lazy Brunch work page and its "full image" link. Why: faster page on phones.
+  Mirror: all 22 files came down (sample/work pages moved back to folder/index.html; robots.txt and sitemap.xml fetched separately). Restored `data-netlify="true" netlify-honeypot="bot-field"` on #qf. Deployed as 6b3173b7305598fc107fffe2; all 22 paths return 200 live, new image loads (420px), no console errors or overflow at 1366/390px; quote form still listed (9 fields, honeypot on, 3 submissions, last 6 Dec). Previous deploy: 6b30239a9b5669700ee8f207.
+- No new form submissions on either site since the 22 Dec enquiry.
+
 ## 2026-12-27
 - **Site 1 (Goodyear)**: added "Do you supply farm, earthmover or industrial tyres?" to "Questions? Answered." and to the FAQ data Google reads (now 16 questions). Wording from the existing Farm, earthmover & industrial tyres line in Tyres & Parts and its "prices on request". No price given. Sitemap date 2026-12-27. Why: rural and trade customers search for this, and the answer was only in a small line.
   Tested locally at 1366px and 390px (no console errors, no overflow, both forms present, axe clean). Deployed as 6b302373140aba629e0d69cf (commit abab072); check_live RESULT: OK; new answer live; security headers present; booking and enquiry forms still listed. Previous deploy: 6b2ed084516a5f56d4d00a6f.
