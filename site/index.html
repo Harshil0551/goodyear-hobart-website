@@ -1670,8 +1670,12 @@ document.querySelectorAll(".flogo").forEach(i=>{i.src=$("#logoImg").src;});
 })();
 
 /* ---------- ticker ---------- */
-const offers = ["<b>DEAL</b> 10% off tyres until 31 Dec","<b>DEAL</b> 20% off labour until 31 Dec","<b>DEAL</b> Up to 25% off detailing","<b>NEW</b> $850 Boost Membership from 1 Jan 2027 — 6th service FREE","<b>MEMBERS</b> 10% off parts &amp; labour","<b>MEMBERS</b> Free wheel alignment with 4 tyres","<b>MEMBERS</b> Free tyre rotation every service","Pick-up &amp; drop-off from $10","<b>SERVICE</b> General service from $129","<b>FREE</b> Tyre inspection — no inspection charge","<b>PRICE BEAT</b> Got a quote? We'll try to beat it — T&amp;Cs apply","<b>NEW</b> Pre-purchase inspections — Japanese $70 · German $100","<b>RWC</b> Roadworthy $145 — drop off, we do the rest","<b>COMBO</b> Service + Mini Detail $279 — save $30","<b>NEW</b> Make your wheels pop — tyre cleaning, all 4 for $120","Afterpay available","Senior &amp; pensioner discounts"].filter(o=>!(o.indexOf("<b>DEAL</b>")===0 && new Date()>DEALS_END));
-$("#ticker").innerHTML = [...offers,...offers].map(o=>`<span>${o}</span><span>•</span>`).join("");
+const offers = ["<b>DEAL</b> 10% off tyres until 31 Dec","<b>DEAL</b> 20% off labour until 31 Dec","<b>DEAL</b> Up to 25% off detailing","<b>NEW</b> $850 Boost Membership from 1 Jan 2027 — 6th service FREE","<b>MEMBERS</b> 10% off parts &amp; labour","<b>MEMBERS</b> Free wheel alignment with 4 tyres","<b>MEMBERS</b> Free tyre rotation every service","Pick-up &amp; drop-off from $10","<b>SERVICE</b> General service from $129","<b>FREE</b> Tyre inspection — no inspection charge","<b>PRICE BEAT</b> Got a quote? We'll try to beat it — T&amp;Cs apply","<b>NEW</b> Pre-purchase inspections — Japanese $70 · German $100","<b>RWC</b> Roadworthy $145 — drop off, we do the rest","<b>COMBO</b> Service + Mini Detail $279 — save $30","<b>NEW</b> Make your wheels pop — tyre cleaning, all 4 for $120","Afterpay available","Senior &amp; pensioner discounts"];
+function renderTicker(dealsEnded){
+  const active = dealsEnded ? offers.filter(o=>!o.startsWith("<b>DEAL</b>")) : offers;
+  $("#ticker").innerHTML = [...active,...active].map(o=>`<span>${o}</span><span>•</span>`).join("");
+}
+renderTicker(new Date() >= DEALS_END);
 
 /* ---------- services ---------- */
 function svcPrice(s){
@@ -1792,7 +1796,7 @@ $("#hoursTable").innerHTML = ["Monday","Tuesday","Wednesday","Thursday","Friday"
 /* ---------- countdown ---------- */
 function tickCountdown(){
   let ms = DEALS_END - new Date(); if (ms<0) ms=0;
-  if (ms===0 && !window.__dealsEnded){ window.__dealsEnded=true; const sec=$("#deals"); if(sec){ const g=sec.querySelector(".deal-grid"); if(g) g.remove(); sec.querySelectorAll(".swipe-hint").forEach(x=>x.remove()); const c=$("#countdown"); if(c) c.remove(); const h=sec.querySelector(".head"); if(h){ h.querySelector(".eyebrow").textContent="Deals"; h.querySelector("h2").textContent="New deals coming soon"; h.querySelector("p").textContent="Our last round of workshop deals has ended. Call us on (03) 6234 3787 or check back soon for the next ones."; } } return; }
+  if (ms===0 && !window.__dealsEnded){ window.__dealsEnded=true; renderTicker(true); const sec=$("#deals"); if(sec){ const g=sec.querySelector(".deal-grid"); if(g) g.remove(); sec.querySelectorAll(".swipe-hint").forEach(x=>x.remove()); const c=$("#countdown"); if(c) c.remove(); const h=sec.querySelector(".head"); if(h){ h.querySelector(".eyebrow").textContent="Deals"; h.querySelector("h2").textContent="New deals coming soon"; h.querySelector("p").textContent="Our last round of workshop deals has ended. Call us on (03) 6234 3787 or check back soon for the next ones."; } } return; }
   if (window.__dealsEnded) return;
   const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
   $("#countdown").innerHTML=[[d,"Days"],[h,"Hours"],[m,"Mins"],[s,"Secs"]].map(([v,l])=>`<div><b>${pad(v)}</b><span>${l}</span></div>`).join("");
