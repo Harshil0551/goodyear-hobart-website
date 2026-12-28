@@ -3,6 +3,14 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-29
+- **Site 1 (Goodyear)**: fixed what the deals section shows after the end-of-year deals end (31 Dec). Before, the "New deals coming soon" message also wiped the links to the Service + Mini Detail combo ($279), tyre cleaning (all 4 for $120) and Goodyear promotions, which are ongoing, and left a stray "Swipe for more" hint on phones. Now only the heading and text change; the links stay and the hint goes. No change before 31 Dec.
+  Tested locally with the clock set to now and to 1 Jan 2027, at 1366px and 390px (no console errors, no overflow, both forms present, ticker drops the three DEAL items after the end date). Deployed as 6b32c634c743ceb173dd5c63 (commit 6e2a978); check_live RESULT: OK; security headers present; booking and enquiry forms still listed. Previous deploy: 6b3173820ded840de1541d28.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show live. 2 days left.
+- **Site 2 (Hobart IT Services)**: the empty top-left cell of the price comparison table now has hidden text "Compared" for screen readers (axe "empty-table-header" fixed). The 7 preview pages (/samples, /work) now wrap their title and intro line in a `<header>` landmark (axe "region" fixed). Full-page screenshots of all 8 pages at 1366px and 390px are pixel-identical before and after.
+  Mirror: all 22 files came down (sample/work pages moved back to folder/index.html; robots.txt and sitemap.xml fetched separately). Restored `data-netlify="true" netlify-honeypot="bot-field"` on #qf. Deployed as 6b32c6fc2877e9131577338f; all 13 checked paths return 200 live, changes live, one form-name field, axe clean live on home and previews, no console errors or overflow at 1366/390px; quote form still listed (9 fields, honeypot on, 3 submissions, last 6 Dec). Previous deploy: 6b319fbfc8601dce5507097c.
+- No new form submissions on either site since the 22 Dec enquiry.
+
 ## 2026-12-28
 - **Codex follow-up, Hobart IT** deployed 6b319fbfc8601dce5507097c. Previous deploy 6b3173b7305598fc107fffe2. Keep align-self:center on summary::after in future builds to prevent overflow on narrow phones. Only this CSS line changed in the 22 live files. Checked all seven previews and FAQ toggles from 320 to 1366 px. Netlify still recognises quote with nine fields and honeypot. Validation, failure and retry passed with simulated responses. Actual notification delivery remains unverified.
 - **Goodyear verification** confirmed live robots.txt points to the canonical sitemap.xml and the sitemap lists the homepage. No redeploy needed.

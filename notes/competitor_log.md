@@ -2,6 +2,21 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-29
+
+### Workshop competitors: what changed
+- **Bridgestone**: website still in maintenance (5th day): offer and terms pages show "We'll be back soon", online bookings unavailable. Homepage teaser unchanged (30% off selected Potenza and Turanza Serenity Plus; 4th tyre free on Dueler A/T002, Ecopia, Firestone, Supercat). The "30% off selected Ecopia" page still unreadable; the teaser says 4th tyre free on Ecopia, so 30% Ecopia stays unconfirmed. Dueler 697 A/T offer page is a 404.
+- **Tyrepower**: no change. Toyo CR1 buy 3 get 1 runs 1–31 Dec 2026 (in-store, participating stores, not with other offers); Michelin gift card (up to $200) still listed. No January deals posted yet.
+- **mycar** Hobart tyres page: back up, no named deal, no prices; rego tyre finder, online buy and book, Tyre Care Plan, Zip.
+- No Hobart January/New Year tyre or service specials found in search.
+- Not re-checked today: Bob Jane (Kumho sale to 12 Jan 2027 as logged), Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- **Jezweb** (Newcastle, Hobart page): websites from $990, managed hosting from $50 a month, AI-run "Fleetpages" sites. New starting price for the ladder.
+- **Site Centre** (Hobart page; listed address Currimundi QLD): standard sites $7,500–$10,000 (range $7,500–$12,000), 6–8 weeks, 12 months free hosting, "no upfront costs".
+- **Airtasker** Hobart web jobs (page updated 7 Nov 2026): typical $120–$249 (median $210); recent jobs $60–$500 (e.g. website modifications $200).
+- whatsthedamage Hobart guide unchanged (small business site $1,490–$6,000; redesign $1,190–$3,800; care plans $80–$200/month).
+
 ## 2026-12-28
 
 ### Workshop competitors: what changed
