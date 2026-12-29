@@ -11,6 +11,7 @@ Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 - **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing, to 31 Dec 2026) still show live. Last day tomorrow; the page hides them by itself after 31 Dec.
 - **Site 2 (Hobart IT Services)**: link-preview tags added to the home page: twitter:card (large image), og:image width/height/alt (alt copied from the existing laptop screenshot), og:site_name, og:locale en_AU. No visible change. Why: links shared on Facebook, LinkedIn, WhatsApp and X show a proper large preview.
   Mirror: all 22 files came down (sample/work pages moved back to folder/index.html; robots.txt and sitemap.xml fetched separately). Restored `data-netlify="true" netlify-honeypot="bot-field"` on #qf. Deployed as 6b34180be589f01ce795bf11; all 21 site paths return 200 live, tags live, form-name injected, no console errors or overflow at 1366/390px; quote form still listed (9 fields, honeypot on, 3 submissions, last 6 Dec). Previous deploy: 6b32c6fc2877e9131577338f.
+- Harshil confirmed Saturday closing is 1:00 pm, so the website is right and was not changed. The AutoGuru listing (Sat 9:00–1:30) is wrong; he fixes it himself. He approved proposal 2 (ask customers for reviews, turn on AutoGuru online booking). That is his own admin; nothing to change on the site.
 - No new form submissions on either site since the 22 Dec enquiry.
 
 ## 2026-12-29
