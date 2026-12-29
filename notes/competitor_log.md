@@ -2,6 +2,20 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-30
+
+### Workshop competitors: what changed
+- **Bridgestone**: website back up after 5 days in maintenance (online Afterpay still "temporarily unavailable", pay in store). Terms confirm: 30% off 4 Turanza Serenity Plus or selected Potenza (not RE-71RS/RZ) runs **15–31 Dec 2026**; 4th tyre free on Ecopia and Firestone 1–31 Dec, Supercat 1 Nov–31 Dec, **Dueler A/T002 to 31 Jan 2027** (the only offer running into January). Participating Bridgestone Select / Service Centre stores. Site has rego/size/vehicle search and online prices. The "30% off Ecopia" page from 29 Dec is not on the offers page; Ecopia is 4th-tyre-free.
+- **Tyrepower**: no change. Toyo CR1 buy 3 get 1 ends 31 Dec 2026; Michelin gift card (up to $200) still listed (detail page not read). No January deals posted. North Hobart store: Mon–Fri 8–5:30, closed weekends, phone to book.
+- **AutoGuru listings**: "Goodyear Autocare Hobart, 96 Brisbane St" (this workshop) shows **no reviews** and **Saturday 9:00–1:30**; our website and Google data say Saturday 9–1. Shows 1 bay / 1 staff, no online booking. "Goodyear Autocare Moonah" rated 4.3 with online quote and booking, 3 bays.
+- No Hobart New Year tyre or service specials found.
+- Not re-checked today: Bob Jane (Kumho sale to 12 Jan 2027 as logged), mycar, Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- **whatsthedamage "AI websites" Hobart guide** (new, Dec 2026): landing page $500–$1,500, business site $1,000–$4,000, rebuild WordPress to static $1,500–$6,000, updates $80–$150/hr. Main Hobart guide unchanged (audit $350–$750, care plans $80–$200/month).
+- **Codingclave** (India, Hobart page, updated 6 Oct 2026): WordPress A$900–A$4,300 (1–2 weeks), custom A$1,200–A$6,900, care A$80–A$240/month; free scoping call, written fixed quote. It quotes others: Forte from $1,450 (3 pages), White Peak from $3,000, Wakeford from $4,000 (not checked).
+- Airtasker and Oneflare Hobart web design pages publish no prices. No New Year specials found.
+
 ## 2026-12-29
 
 ### Workshop competitors: what changed
