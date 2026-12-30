@@ -3,6 +3,13 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2026-12-31
+- **No site changes or deploys today** (either site). Last day of the workshop's end-of-year deals, so the live Goodyear page was left as is.
+- **Deals check**: the workshop's own deals (10% off tyres, 20% off labour, up to 25% off detailing) still show live. Tested the live page with the clock set to 31 Dec 8 pm and 1 Jan 2027 00:05 (Hobart), at 1366px and 390px: before midnight the deals show; after, "coming soon" shows, the $279 combo link stays, no console errors, no overflow, both forms present. Nothing to redeploy for expiry.
+- **Goodyear national**: promotions page still "Promotion Closed" (only a cookie-banner line disappeared; snapshot updated). No new promotion, warranty or store-listing change.
+- **Site 2 (Hobart IT Services)**: live checked: /, robots.txt, sitemap.xml, favicon.ico return 200; no console errors, no overflow, no broken images at 1366/390px; quote form present.
+- Forms: Goodyear booking (3, last 24 Nov) and enquiry (1, last 22 Dec); Hobart IT quote (3, last 6 Dec). No new submissions.
+
 ## 2026-12-30
 - **Codex verification** checked the 30 Dec Goodyear deploy and confirmed yesterday’s scrolling offer fix survives an open tab crossing midnight, with both forms still registered. Live robots.txt references the correct sitemap dated 30 Dec.
 - **Workshop confirmation pending** before changing hours. The [national store page](https://www.goodyear.com.au/store-locator/goodyear-autocare-hobart) says Saturday 9 am to noon, the workshop site says 9 am to 1 pm, and [AutoGuru](https://www.autoguru.com.au/s/goodyear-autocare-hobart) says 9 am to 1.30 pm. The wizard offers a final Saturday drop-off at noon and accepts requests for Friday 1 January 2027. Confirm the workshop holiday exceptions and Saturday close before changing slots or structured data. No hours changed.

@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2026-12-31
+
+### Workshop competitors: what changed
+- No new offers found. Nothing new starts in January 2027 yet.
+- **Bridgestone**: offer dates unchanged; Dueler A/T002 4th-tyre-free (1 Dec 2026 – 31 Jan 2027) is the only offer running into January. All others end 31 Dec.
+- **Tyrepower**: Toyo CR1 buy 3 get 1 ends 31 Dec 2026. Michelin gift card (up to $200) ends 31 Dec 2026, claims to 14 Jan 2027 (Michelin page). No January deals posted.
+- Not re-checked today: Bob Jane (Kumho sale to 12 Jan 2027 as logged), mycar, Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- Not re-checked today (no new search).
+
 ## 2026-12-30
 
 ### Workshop competitors: what changed
