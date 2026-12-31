@@ -2,6 +2,15 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2027-01-01
+
+### Workshop competitors: what changed
+- **Tyrepower**: specials page now lists only a new **Kumho Summer Sale, buy 3 get 1 free** (Solus TA21, Ecsta Sport A/S PA71, Crugen HP71, Road Venture AT52; set of 4 same tyre on one vehicle; not with other offers; not trade/fleet), **1–31 Jan 2027**, no state limit stated. Toyo CR1 and Michelin gift card offers gone (ended 31 Dec). Not something we propose (4th-tyre-free rule).
+- Not re-checked today: Bridgestone (Dueler A/T002 offer to 31 Jan 2027 as logged), Bob Jane (Kumho sale to 12 Jan 2027 as logged), mycar, Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- Not re-checked today.
+
 ## 2026-12-31
 
 ### Workshop competitors: what changed
