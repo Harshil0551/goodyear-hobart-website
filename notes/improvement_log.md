@@ -4,7 +4,7 @@ Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
 ## 2027-01-02
-- **No site changes or deploys today** (either site).
+- **Codex follow-up** after the morning checks. Goodyear footer navigation now reads “Workshop deals” instead of “End-of-year deals”. The terms and footer price note remain unchanged pending confirmation. Commit b6c7cc4, live deploy 6b3836bd91d054d300fe2262, previous deploy 6b3417b10b59c1ffc6d2af83. Rechecked the live files, security headers, robots and sitemap, both registered forms and desktop link. Tested booking navigation and simulated enquiry retry on the downloaded page at 390 and 1366 px. No Hobart IT deploy.
 - **Deals check (live)**: Goodyear page at 1366px and 390px still shows "New deals coming soon" (end-of-year deals hidden since 31 Dec) and the Goodyear deals & warranties section; no console errors, no failed files, no overflow; booking and enquiry forms present. www redirects (301).
 - **Goodyear national**: promotions page still "Promotion Closed". Only change: Hobart store page map footer "©2026 Google" to "©2027 Google" (snapshot updated). No new promotion, warranty or store-listing change.
 - **Site 2 (Hobart IT Services)**: live checked at 1366/390px: no console errors, no failed files, no overflow; quote form present.
