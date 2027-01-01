@@ -3,6 +3,14 @@
 Small daily website improvements. Newest first.
 Rollback: redeploy the "previous deploy" listed for that day in Netlify.
 
+## 2027-01-02
+- **No site changes or deploys today** (either site).
+- **Deals check (live)**: Goodyear page at 1366px and 390px still shows "New deals coming soon" (end-of-year deals hidden since 31 Dec) and the Goodyear deals & warranties section; no console errors, no failed files, no overflow; booking and enquiry forms present. www redirects (301).
+- **Goodyear national**: promotions page still "Promotion Closed". Only change: Hobart store page map footer "©2026 Google" to "©2027 Google" (snapshot updated). No new promotion, warranty or store-listing change.
+- **Site 2 (Hobart IT Services)**: live checked at 1366/390px: no console errors, no failed files, no overflow; quote form present.
+- Forms: Goodyear booking (3, last 24 Nov) and enquiry (1, last 22 Dec); Hobart IT quote (3, last 6 Dec). No new submissions.
+- Still pending Harshil's OK: remove the stale "End-of-year deals end/valid until 31 December 2026" lines from the terms list and footer price note.
+
 ## 2027-01-01
 - **No site changes or deploys today** (either site).
 - **Deals expiry check (live)**: the workshop's end-of-year deals (10% tyres, 20% labour, up to 25% detailing) hid by themselves after 31 Dec. Live page at 1366px and 390px shows "New deals coming soon" with the $279 combo, tyre cleaning ($120) and Goodyear promotions links; the three DEAL ticker items are gone; no console errors, no failed files, no overflow; booking and enquiry forms present. No cleanup redeploy needed.

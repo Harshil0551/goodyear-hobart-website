@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2027-01-02
+
+### Workshop competitors: what changed
+- **Bridgestone**: offers terms page back in maintenance ("We'll be back soon"); January offers not readable. Dueler A/T002 4th-tyre-free to 31 Jan 2027 stays as logged, unconfirmed today.
+- **Bob Jane**: no new deal found in search (the Kumho/Yokohama 35% sale ended 30 Nov 2026). Kumho sale to 12 Jan 2027 as logged, not re-read.
+- **mycar**: no January deal found in search.
+- Not re-checked today: Tyrepower (Kumho buy 3 get 1, 1–31 Jan 2027, logged yesterday), Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- Not re-checked today.
+
 ## 2027-01-01
 
 ### Workshop competitors: what changed
