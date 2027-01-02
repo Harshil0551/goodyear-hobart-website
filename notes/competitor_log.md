@@ -2,6 +2,17 @@
 
 Short factual notes from the daily competitor watch. Newest first. Never copy competitors' text or images.
 
+## 2027-01-03
+
+### Workshop competitors: what changed
+- **mycar** Hobart tyres page: now shows a site-wide "Cyber security incident" banner (details not read). Hobart store and price data failed to load on the page. No Hobart deal listed. Still has rego/vehicle/size tyre finder, online booking, Tyre Care Plan and a "Tyre price guarantee" link.
+- **OzBargain tyre tag** (copy from 1 Jan): all December deals have expired (Costco Michelin gift cards, Bob Jane QLD-only 50% one-day sale). No new Tasmanian or national January tyre deal posted.
+- **Tyrepower North Hobart**: store page lists no deals (copy may be stale). Kumho buy 3 get 1 (1–31 Jan 2027) stays as logged on 1 Jan. We do not propose it (4th-tyre-free rule).
+- Not re-checked today: Bridgestone, Bob Jane, Beaurepaires, Ultra Tune, JAX, independents.
+
+### IT / web design: what changed
+- Not re-checked today.
+
 ## 2027-01-02
 
 ### Workshop competitors: what changed
